@@ -1,0 +1,49 @@
+cohort,score,cut,pop,met,pct_enrol,n
+Local ward,APACHE II,8,All patients,Patients per arm,0.254653760238273,372
+Local ward,APACHE II,8,All patients,Patients screened,0.254653760238273,2922
+Local ward,APACHE II,8,No organ failure at enrollment,Patients per arm,0.153387937453462,644
+Local ward,APACHE II,8,No organ failure at enrollment,Patients screened,0.153387937453462,8398
+MIMIC-IV ICU,APACHE II,8,All patients,Patients per arm,0.912621359223301,374
+MIMIC-IV ICU,APACHE II,8,All patients,Patients screened,0.912621359223301,820
+MIMIC-IV ICU,APACHE II,8,No organ failure at enrollment,Patients per arm,0.434466019417476,2046
+MIMIC-IV ICU,APACHE II,8,No organ failure at enrollment,Patients screened,0.434466019417476,9419
+eICU,APACHE II,8,All patients,Patients per arm,0.825717321997875,561
+eICU,APACHE II,8,All patients,Patients screened,0.825717321997875,1359
+eICU,APACHE II,8,No organ failure at enrollment,Patients per arm,0.422954303931987,3033
+eICU,APACHE II,8,No organ failure at enrollment,Patients screened,0.422954303931987,14342
+Local ward,BISAP,3,All patients,Patients per arm,0.0982874162323157,194
+Local ward,BISAP,3,All patients,Patients screened,0.0982874162323157,3948
+Local ward,BISAP,3,No organ failure at enrollment,Patients per arm,0.0565897244973939,298
+Local ward,BISAP,3,No organ failure at enrollment,Patients screened,0.0565897244973939,10532
+MIMIC-IV ICU,BISAP,3,All patients,Patients per arm,0.408980582524272,209
+MIMIC-IV ICU,BISAP,3,All patients,Patients screened,0.408980582524272,1023
+MIMIC-IV ICU,BISAP,3,No organ failure at enrollment,Patients per arm,0.12621359223301,1073
+MIMIC-IV ICU,BISAP,3,No organ failure at enrollment,Patients screened,0.12621359223301,17003
+eICU,BISAP,3,All patients,Patients per arm,0.255047821466525,232
+eICU,BISAP,3,All patients,Patients screened,0.255047821466525,1820
+eICU,BISAP,3,No organ failure at enrollment,Patients per arm,0.0573857598299681,1122
+eICU,BISAP,3,No organ failure at enrollment,Patients screened,0.0573857598299681,39104
+Local ward,Glasgow,3,All patients,Patients per arm,0.170513775130305,342
+Local ward,Glasgow,3,All patients,Patients screened,0.170513775130305,4012
+Local ward,Glasgow,3,No organ failure at enrollment,Patients per arm,0.0945644080416977,838
+Local ward,Glasgow,3,No organ failure at enrollment,Patients screened,0.0945644080416977,17724
+MIMIC-IV ICU,Glasgow,3,All patients,Patients per arm,0.405339805825243,229
+MIMIC-IV ICU,Glasgow,3,All patients,Patients screened,0.405339805825243,1130
+MIMIC-IV ICU,Glasgow,3,No organ failure at enrollment,Patients per arm,0.145631067961165,1122
+MIMIC-IV ICU,Glasgow,3,No organ failure at enrollment,Patients screened,0.145631067961165,15409
+eICU,Glasgow,3,All patients,Patients per arm,0.482465462274177,383
+eICU,Glasgow,3,All patients,Patients screened,0.482465462274177,1588
+eICU,Glasgow,3,No organ failure at enrollment,Patients per arm,0.185972369819341,2361
+eICU,Glasgow,3,No organ failure at enrollment,Patients screened,0.185972369819341,25391
+Local ward,SIRS,2,All patients,Patients per arm,0.366344005956813,684
+Local ward,SIRS,2,All patients,Patients screened,0.366344005956813,3735
+Local ward,SIRS,2,No organ failure at enrollment,Patients per arm,0.294862248696947,1163
+Local ward,SIRS,2,No organ failure at enrollment,Patients screened,0.294862248696947,7889
+MIMIC-IV ICU,SIRS,2,All patients,Patients per arm,0.907766990291262,402
+MIMIC-IV ICU,SIRS,2,All patients,Patients screened,0.907766990291262,886
+MIMIC-IV ICU,SIRS,2,No organ failure at enrollment,Patients per arm,0.463592233009709,2196
+MIMIC-IV ICU,SIRS,2,No organ failure at enrollment,Patients screened,0.463592233009709,9474
+eICU,SIRS,2,All patients,Patients per arm,0.73432518597237,573
+eICU,SIRS,2,All patients,Patients screened,0.73432518597237,1561
+eICU,SIRS,2,No organ failure at enrollment,Patients per arm,0.384697130712009,2741
+eICU,SIRS,2,No organ failure at enrollment,Patients screened,0.384697130712009,14251

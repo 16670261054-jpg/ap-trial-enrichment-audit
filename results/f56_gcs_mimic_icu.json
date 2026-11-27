@@ -1,0 +1,16 @@
+{
+ "stays_with_ETT_verbal": 237,
+ "gcs_lt15_main": 465,
+ "gcs_lt15_alt": 308,
+ "apache_changed": 216,
+ "apache_median_main": 16.0,
+ "apache_median_alt": 15.0,
+ "AUC_all_APACHE2": 0.859,
+ "AUC_newonset_APACHE2": 0.715,
+ "AUC_all_APACHE2_gcsalt": 0.831,
+ "AUC_newonset_APACHE2_gcsalt": 0.717,
+ "AUC_all_BISAP4": 0.728,
+ "AUC_newonset_BISAP4": 0.648,
+ "AUC_all_BISAP4_gcsalt": 0.657,
+ "AUC_newonset_BISAP4_gcsalt": 0.643
+}

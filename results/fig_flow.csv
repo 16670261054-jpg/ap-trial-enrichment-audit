@@ -1,0 +1,5 @@
+﻿cohort,N,events,OF0,OF0_rule,new_onset_noOF0,hospitals
+Local ward,1343,200,190,,,1
+MIMIC-IV hospital,4440,415,120,440.0,108.0,1
+MIMIC-IV ICU,824,294,215,396.0,38.0,1
+eICU,941,230,259,396.0,29.0,161

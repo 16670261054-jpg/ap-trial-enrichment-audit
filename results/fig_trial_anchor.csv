@@ -1,0 +1,8 @@
+﻿trial,pmid,journal,assumed,observed,endpoint,result
+PYTHON,25409371,NEJM 2014,40,27.0,Infection or death,Negative
+APEC,32682482,Lancet 2020,48,44.0,Complications or death,Negative
+TRACE,35713670,Intensive Care Med 2022,25,18.1,Infected necrosis,Negative
+WATERFALL,36103415,NEJM 2022,35,17.3,Moderately severe or severe AP,Negative
+TIMING,40658249,Intensive Care Med 2025,50,36.8,Complications or death,Negative
+GOULASH,41786585,Gut 2026,10,5.9,Death or severe AP,Negative
+COX-2 (AJG),32142484,Am J Gastroenterol 2020,40,39.78,Severe AP (persistent OF),Positive

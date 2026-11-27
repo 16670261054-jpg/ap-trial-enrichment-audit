@@ -1,0 +1,13 @@
+﻿cohort,grp,N
+Local ward,"OF at entry, event",94
+Local ward,"OF at entry, no event",96
+Local ward,"No OF at entry, event",106
+Local ward,"No OF at entry, no event",1047
+MIMIC-IV ICU,"OF at entry, event",256
+MIMIC-IV ICU,"OF at entry, no event",140
+MIMIC-IV ICU,"No OF at entry, event",38
+MIMIC-IV ICU,"No OF at entry, no event",390
+eICU,"OF at entry, event",201
+eICU,"OF at entry, no event",195
+eICU,"No OF at entry, event",29
+eICU,"No OF at entry, no event",516

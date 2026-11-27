@@ -1,0 +1,20 @@
+﻿db,variable,n_measured,N,pct
+local,Temperature,1329,1343,0.9896
+local,Heart rate,1332,1343,0.9918
+local,Respiratory rate,1331,1343,0.9911
+local,Blood pressure,1331,1343,0.9911
+local,White cell count,1261,1343,0.9389
+local,Haematocrit,1217,1343,0.9062
+local,Sodium,1247,1343,0.9285
+local,Potassium,1250,1343,0.9308
+local,Creatinine,1163,1343,0.866
+local,Urea/BUN,1142,1343,0.8503
+local,Glucose,891,1343,0.6634
+local,Calcium,1218,1343,0.9069
+local,Albumin,1163,1343,0.866
+local,CRP,517,1343,0.385
+local,pH,730,1343,0.5436
+local,PaO2,731,1343,0.5443
+local,PaCO2,731,1343,0.5443
+local,Mental status,1341,1343,0.9985
+local,Pleural effusion,1341,1343,0.9985

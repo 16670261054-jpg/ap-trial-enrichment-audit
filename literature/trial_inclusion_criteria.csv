@@ -1,0 +1,18 @@
+rule_id,pmid,trial,journal_year,n_randomized,inclusion_rule_verbatim_summary,time_window,rule_to_simulate
+R_APACHE8_OR_GLASGOW3_OR_CRP150,25409371,PYTRHON (early enteral vs on-demand),NEJM 2014,208,predicted severe AP: APACHE II>=8 or Imrie/modified Glasgow>=3 or CRP>150 mg/L,within 24h of ED/72h of admission,APACHE II>=8 OR Glasgow>=3 OR CRP>150
+R_APACHE8_OR_GLASGOW3_OR_CRP150,32682482,APEC (urgent ERCP),Lancet 2020,232,predicted severe biliary AP: APACHE II>=8 or Imrie>=3 or CRP>150 mg/L,within 24h of ED presentation,APACHE II>=8 OR Glasgow>=3 OR CRP>150
+R_APACHE8_AND_CRP150,38708888,Balanced vs normal saline stepped-wedge,Ann Surg 2025,259,pSAP: APACHE II>=8 and CRP>150 mg/L,within 72h of symptom onset,APACHE II>=8 AND CRP>150
+R_APACHE8_PLUS_NECROSIS,35713670,TRACE thymosin alpha 1,Intensive Care Med 2022,508,predicted severe necrotizing AP: APACHE II>=8 plus CT necrosis,within 7 days of onset,APACHE II>=8 (necrosis part not simulable on admission)
+R_APACHE7_OR_MARSHALL2,40301118,COX-2 inhibitor,Gut 2025,348,APACHE II>=7 or modified Marshall>=2 in any organ,onset <1 week; age 18-75,APACHE II>=7 OR any Marshall organ>=2
+R_SIRS,41938843,Zegocractin (Auxora) CARPO,EClinicalMedicine 2026,216,AP with SIRS,early after admission,SIRS>=2
+R_SIRS_HYPOX,33939666,Auxora phase 2,Pancreas 2021,21,AP with SIRS and hypoxemia,early after admission,SIRS>=2 AND hypoxemia
+R_PSAP_UNSPEC,26112745,Pentoxifylline,Gastroenterology 2015,28,pSAP (definition not in abstract),within 72h of diagnosis,not simulable from abstract
+R_PSAP_UNSPEC,32142484,COX-2 inhibitors (earlier),Am J Gastroenterol 2020,190,predicted SAP (definition not in abstract),early,not simulable from abstract
+R_PSAP_UNSPEC,34996820,Ketorolac,Clin Med Res 2022,56,predicted SAP (definition not in abstract),early,not simulable from abstract
+R_OD1_48H,20663207,Activated protein C (APCAP),Crit Care 2010,32,SAP with >=1 organ dysfunction; <48h since first OD,<48h from first OD,any Marshall organ>=2 (already-present OF by design)
+R_ICU,40885608,Albumin,Pancreatology 2025,60,AP admitted to ICU,ICU,ICU admission (setting not score)
+R_ANC_PERSIST_OF,40658249,TIMING drainage,Intensive Care Med 2025,120,ANC plus early persistent OF,>=7 days after onset,not an admission rule (late phase)
+R_ALLCOMERS_NO_OF,36103415,WATERFALL (aggressive vs moderate fluids),NEJM 2022,249,all AP; excluded OF present at enrollment,within 24h of diagnosis,reference: all-comers without admission OF
+R_ALLCOMERS,41786585,GOULASH (high vs low energy nutrition),Gut 2026,636,AP regardless of predicted severity,early,reference: all-comers
+R_BISAP3,,(not a trial rule here; guideline/Chinese trial common),—,,BISAP>=3,within 24h,BISAP>=3
+R_PERSIST_SIRS,,(prognostic rule; Mofidi/Singh),—,,SIRS persisting >48h,48h,SIRS>=2 at both ~0h and ~48h

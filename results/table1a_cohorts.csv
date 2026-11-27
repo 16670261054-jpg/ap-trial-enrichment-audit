@@ -1,0 +1,17 @@
+﻿characteristic,Local ward,MIMIC-IV hospital,MIMIC-IV ICU,eICU
+"Age, years, median (IQR)",47 (35–61),58 (44–71),59 (46–73.25),53 (42–66)
+"Male sex, n (%)",854 (63.6),"2,239 (50.4)",481 (58.4),571 (60.7)
+"In-hospital death, n (%)",25 (1.9),102 (2.3),94 (11.4),62 (6.6)
+Setting,"Pancreatitis ward, 1 hospital (China)","All admissions, 1 hospital (USA)","ICU stays, 1 hospital (USA)","ICU stays, 161 hospitals (USA)"
+"Patients, n","1,343","4,440",824,941
+"Primary end point, n (%)",200 (14.9),415 (9.3),294 (35.7),230 (24.4)
+Primary end point definition,Persistent OF >48 h (records),"Organ support >=48 h, persistent renal failure or death",Persistent OF (modified Marshall),Persistent OF (modified Marshall)
+"Organ failure at time zero, n (%)",190 (14.1),120 (2.7),215 (26.1),259 (27.5)
+"Organ failure by end of 24-h scoring window, n (%)",Admission values only,440 (9.9),396 (48.1),396 (42.1)
+"End-point events with organ failure at time zero, n (% of events)",94 (47.0),86 (20.7),144 (49.0),132 (57.4)
+"End-point events with organ failure by 24 h, n (% of events)",Admission values only,287 (69.2),256 (87.1),201 (87.4)
+"New-onset end point after 24 h, n (% of patients without organ failure by 24 h)",Not time-stamped,108 (2.7),38 (8.9),29 (5.3)
+"APACHE II, median (IQR)",5 (2–8),—,16 (11–24),12 (9–17)
+"SIRS criteria, median (IQR)",1 (0–2),—,3 (2–3),2 (1–3)
+"Glasgow (7-item), median (IQR)",1 (0–2),1 (0–2),2 (1–3),2 (2–3)
+"BISAP, median (IQR)",1 (0–2),—,2 (2–3),2 (1–3)

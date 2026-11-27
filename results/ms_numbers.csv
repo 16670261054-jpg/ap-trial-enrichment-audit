@@ -1,0 +1,548 @@
+﻿key,value,source
+Local ward|simulable rules|pct_flag|min,9.8,fig_rule_main.csv
+Local ward|simulable rules|pct_flag|max,36.9,fig_rule_main.csv
+Local ward|simulable rules|pct_flag_with_OF0|min,19.5,fig_rule_main.csv
+Local ward|simulable rules|pct_flag_with_OF0|max,44.5,fig_rule_main.csv
+Local ward|simulable rules|pct_events_already_OF0|min,48.0,fig_rule_main.csv
+Local ward|simulable rules|pct_events_already_OF0|max,71.3,fig_rule_main.csv
+Local ward|simulable rules|PPV|min,25.0,fig_rule_main.csv
+Local ward|simulable rules|PPV|max,56.8,fig_rule_main.csv
+Local ward|simulable rules|sensitivity|min,37.5,fig_rule_main.csv
+Local ward|simulable rules|sensitivity|max,77.5,fig_rule_main.csv
+Local ward|simulable rules|n_per_arm ratio noOF0/all|min,1.54,fig_rule_main.csv
+Local ward|simulable rules|n_per_arm ratio noOF0/all|max,2.46,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag|min,40.5,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag|max,95.3,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag_with_OF0|min,27.4,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag_with_OF0|max,39.2,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0|min,49.3,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0|max,54.9,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|PPV|min,36.9,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|PPV|max,54.6,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|sensitivity|min,59.2,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|sensitivity|max,99.3,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|n_per_arm ratio noOF0/all|min,1.52,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|n_per_arm ratio noOF0/all|max,1.71,fig_rule_main.csv
+eICU|simulable rules|pct_flag|min,25.5,fig_rule_main.csv
+eICU|simulable rules|pct_flag|max,88.1,fig_rule_main.csv
+eICU|simulable rules|pct_flag_with_OF0|min,31.2,fig_rule_main.csv
+eICU|simulable rules|pct_flag_with_OF0|max,52.1,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0|min,56.6,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0|max,65.3,fig_rule_main.csv
+eICU|simulable rules|PPV|min,27.5,fig_rule_main.csv
+eICU|simulable rules|PPV|max,51.7,fig_rule_main.csv
+eICU|simulable rules|sensitivity|min,53.9,fig_rule_main.csv
+eICU|simulable rules|sensitivity|max,99.1,fig_rule_main.csv
+eICU|simulable rules|n_per_arm ratio noOF0/all|min,1.7,fig_rule_main.csv
+eICU|simulable rules|n_per_arm ratio noOF0/all|max,1.83,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag|min,10.8,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag|max,11.0,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag_with_OF0|min,12.9,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag_with_OF0|max,13.1,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0|min,25.5,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0|max,25.7,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|PPV|min,38.5,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|PPV|max,39.0,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|sensitivity|min,45.1,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|sensitivity|max,45.3,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|n_per_arm ratio noOF0/all|min,1.26,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|n_per_arm ratio noOF0/all|max,1.26,fig_rule_main.csv
+Local ward|dilution|power_true|min,0.121,fig_dilution.csv
+Local ward|dilution|power_true|max,0.303,fig_dilution.csv
+Local ward|dilution|N_ratio|min,3.8,fig_dilution.csv
+Local ward|dilution|N_ratio|max,12.6,fig_dilution.csv
+MIMIC-IV ICU|dilution|power_true|min,0.242,fig_dilution.csv
+MIMIC-IV ICU|dilution|power_true|max,0.289,fig_dilution.csv
+MIMIC-IV ICU|dilution|N_ratio|min,4.0,fig_dilution.csv
+MIMIC-IV ICU|dilution|N_ratio|max,4.9,fig_dilution.csv
+MIMIC-IV hospital|dilution|power_true|min,0.541,fig_dilution.csv
+MIMIC-IV hospital|dilution|power_true|max,0.592,fig_dilution.csv
+MIMIC-IV hospital|dilution|N_ratio|min,1.6,fig_dilution.csv
+MIMIC-IV hospital|dilution|N_ratio|max,1.8,fig_dilution.csv
+eICU|dilution|power_true|min,0.16,fig_dilution.csv
+eICU|dilution|power_true|max,0.219,fig_dilution.csv
+eICU|dilution|N_ratio|min,5.6,fig_dilution.csv
+eICU|dilution|N_ratio|max,8.4,fig_dilution.csv
+Local ward|jaccard core|min,0.22,fig_jaccard_long.csv
+Local ward|jaccard core|max,0.37,fig_jaccard_long.csv
+MIMIC-IV ICU|jaccard core|min,0.42,fig_jaccard_long.csv
+MIMIC-IV ICU|jaccard core|max,0.85,fig_jaccard_long.csv
+eICU|jaccard core|min,0.31,fig_jaccard_long.csv
+eICU|jaccard core|max,0.74,fig_jaccard_long.csv
+trials|n with assumed and observed,7,fig_trial_anchor.csv
+trials|n observed < assumed,7,fig_trial_anchor.csv
+trials|observed/assumed|min,0.49,fig_trial_anchor.csv
+trials|observed/assumed|max,0.99,fig_trial_anchor.csv
+trials|baseline OF pct|min,7.0,fig_trial_baselineOF.csv
+trials|baseline OF pct|max,78.2,fig_trial_baselineOF.csv
+Local ward|events missed by all core rules,27,f10_local_audit.json
+Local ward|events missed by all core rules pct,13.5,f10_local_audit.json
+eICU|events missed by all core rules,1,f20_eicu_audit.json
+MIMIC-IV ICU|events missed by all core rules,1,f30_mimic_audit.json
+Local ward|sens CRP measured|pct_flag_with_OF0|min,24.1,fig_sensitivity.csv
+Local ward|sens CRP measured|pct_flag_with_OF0|max,51.7,fig_sensitivity.csv
+Local ward|sens CRP measured|PPV|min,28.1,fig_sensitivity.csv
+Local ward|sens CRP measured|PPV|max,60.3,fig_sensitivity.csv
+Local ward|sens CRP measured|N_per_arm|min,171.0,fig_sensitivity.csv
+Local ward|sens CRP measured|N_per_arm|max,590.0,fig_sensitivity.csv
+Local ward|sens PaO2 measured|pct_flag_with_OF0|min,28.8,fig_sensitivity.csv
+Local ward|sens PaO2 measured|pct_flag_with_OF0|max,49.0,fig_sensitivity.csv
+Local ward|sens PaO2 measured|PPV|min,33.0,fig_sensitivity.csv
+Local ward|sens PaO2 measured|PPV|max,58.6,fig_sensitivity.csv
+Local ward|sens PaO2 measured|N_per_arm|min,182.0,fig_sensitivity.csv
+Local ward|sens PaO2 measured|N_per_arm|max,472.0,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|pct_flag_with_OF0|min,19.5,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|pct_flag_with_OF0|max,44.5,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|PPV|min,27.4,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|PPV|max,59.1,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|N_per_arm|min,179.0,fig_sensitivity.csv
+Local ward|sens Persistent OF >=2 days|N_per_arm|max,608.0,fig_sensitivity.csv
+Local ward|sens Primary|pct_flag_with_OF0|min,19.5,fig_sensitivity.csv
+Local ward|sens Primary|pct_flag_with_OF0|max,44.5,fig_sensitivity.csv
+Local ward|sens Primary|PPV|min,25.0,fig_sensitivity.csv
+Local ward|sens Primary|PPV|max,56.8,fig_sensitivity.csv
+Local ward|sens Primary|N_per_arm|min,194.0,fig_sensitivity.csv
+Local ward|sens Primary|N_per_arm|max,686.0,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|pct_flag_with_OF0|min,19.5,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|pct_flag_with_OF0|max,44.5,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|PPV|min,34.1,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|PPV|max,62.1,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|N_per_arm|min,161.0,fig_sensitivity.csv
+Local ward|sens Severity grade (severe)|N_per_arm|max,451.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|pct_flag_with_OF0|min,25.6,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|pct_flag_with_OF0|max,38.3,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|PPV|min,31.6,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|PPV|max,49.2,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|N_per_arm|min,254.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens CKD excluded|N_per_arm|max,502.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|pct_flag_with_OF0|min,27.5,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|pct_flag_with_OF0|max,39.2,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|PPV|min,4.7,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|PPV|max,6.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|N_per_arm|min,3477.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens New-onset OF|N_per_arm|max,4529.0,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|pct_flag_with_OF0|min",25.6,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|pct_flag_with_OF0|max",38.3,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|PPV|min",4.2,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|PPV|max",5.4,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|N_per_arm|min",3841.0,fig_sensitivity.csv
+"MIMIC-IV ICU|sens New-onset OF, CKD excluded|N_per_arm|max",5098.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|pct_flag_with_OF0|min,48.9,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|pct_flag_with_OF0|max,69.1,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|PPV|min,36.9,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|PPV|max,54.6,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|N_per_arm|min,210.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens OF by enrolment (24 h)|N_per_arm|max,403.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|pct_flag_with_OF0|min,27.5,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|pct_flag_with_OF0|max,39.2,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|PPV|min,39.3,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|PPV|max,56.7,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|N_per_arm|min,195.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens Organ-support end point|N_per_arm|max,366.0,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|pct_flag_with_OF0|min",46.4,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|pct_flag_with_OF0|max",67.4,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|PPV|min",39.3,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|PPV|max",56.7,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|N_per_arm|min",195.0,fig_sensitivity.csv
+"MIMIC-IV ICU|sens Organ-support end point, OF by 24 h|N_per_arm|max",366.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|pct_flag_with_OF0|min,27.5,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|pct_flag_with_OF0|max,39.2,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|PPV|min,36.9,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|PPV|max,54.6,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|N_per_arm|min,210.0,fig_sensitivity.csv
+MIMIC-IV ICU|sens Primary|N_per_arm|max,403.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|pct_flag_with_OF0|min,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|pct_flag_with_OF0|max,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|PPV|min,31.4,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|PPV|max,31.4,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|N_per_arm|min,508.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens CKD excluded|N_per_arm|max,508.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|pct_flag_with_OF0|min,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|pct_flag_with_OF0|max,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|PPV|min,10.4,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|PPV|max,10.4,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|N_per_arm|min,1917.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens New-onset OF|N_per_arm|max,1917.0,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|pct_flag_with_OF0|min",13.1,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|pct_flag_with_OF0|max",13.1,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|PPV|min",8.3,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|PPV|max",8.3,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|N_per_arm|min",2451.0,fig_sensitivity.csv
+"MIMIC-IV hospital|sens New-onset OF, CKD excluded|N_per_arm|max",2451.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|pct_flag_with_OF0|min,41.2,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|pct_flag_with_OF0|max,41.2,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|PPV|min,39.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|PPV|max,39.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|N_per_arm|min,371.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens OF by enrolment (24 h)|N_per_arm|max,371.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|pct_flag_with_OF0|min,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|pct_flag_with_OF0|max,13.1,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|PPV|min,39.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|PPV|max,39.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|N_per_arm|min,371.0,fig_sensitivity.csv
+MIMIC-IV hospital|sens Primary|N_per_arm|max,371.0,fig_sensitivity.csv
+eICU|sens CKD excluded|pct_flag_with_OF0|min,28.6,fig_sensitivity.csv
+eICU|sens CKD excluded|pct_flag_with_OF0|max,48.9,fig_sensitivity.csv
+eICU|sens CKD excluded|PPV|min,24.9,fig_sensitivity.csv
+eICU|sens CKD excluded|PPV|max,47.9,fig_sensitivity.csv
+eICU|sens CKD excluded|N_per_arm|min,266.0,fig_sensitivity.csv
+eICU|sens CKD excluded|N_per_arm|max,690.0,fig_sensitivity.csv
+eICU|sens New-onset OF|pct_flag_with_OF0|min,31.4,fig_sensitivity.csv
+eICU|sens New-onset OF|pct_flag_with_OF0|max,52.1,fig_sensitivity.csv
+eICU|sens New-onset OF|PPV|min,3.3,fig_sensitivity.csv
+eICU|sens New-onset OF|PPV|max,3.9,fig_sensitivity.csv
+eICU|sens New-onset OF|N_per_arm|min,5431.0,fig_sensitivity.csv
+eICU|sens New-onset OF|N_per_arm|max,6459.0,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|pct_flag_with_OF0|min",28.6,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|pct_flag_with_OF0|max",48.9,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|PPV|min",3.4,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|PPV|max",4.3,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|N_per_arm|min",4972.0,fig_sensitivity.csv
+"eICU|sens New-onset OF, CKD excluded|N_per_arm|max",6366.0,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|pct_flag_with_OF0|min,47.6,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|pct_flag_with_OF0|max,77.5,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|PPV|min,28.7,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|PPV|max,51.7,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|N_per_arm|min,232.0,fig_sensitivity.csv
+eICU|sens OF by enrolment (24 h)|N_per_arm|max,574.0,fig_sensitivity.csv
+eICU|sens Organ-support end point|pct_flag_with_OF0|min,31.4,fig_sensitivity.csv
+eICU|sens Organ-support end point|pct_flag_with_OF0|max,52.1,fig_sensitivity.csv
+eICU|sens Organ-support end point|PPV|min,25.9,fig_sensitivity.csv
+eICU|sens Organ-support end point|PPV|max,48.8,fig_sensitivity.csv
+eICU|sens Organ-support end point|N_per_arm|min,258.0,fig_sensitivity.csv
+eICU|sens Organ-support end point|N_per_arm|max,655.0,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|pct_flag_with_OF0|min",46.7,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|pct_flag_with_OF0|max",77.9,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|PPV|min",25.9,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|PPV|max",48.8,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|N_per_arm|min",258.0,fig_sensitivity.csv
+"eICU|sens Organ-support end point, OF by 24 h|N_per_arm|max",655.0,fig_sensitivity.csv
+eICU|sens Primary|pct_flag_with_OF0|min,31.4,fig_sensitivity.csv
+eICU|sens Primary|pct_flag_with_OF0|max,52.1,fig_sensitivity.csv
+eICU|sens Primary|PPV|min,28.7,fig_sensitivity.csv
+eICU|sens Primary|PPV|max,51.7,fig_sensitivity.csv
+eICU|sens Primary|N_per_arm|min,232.0,fig_sensitivity.csv
+eICU|sens Primary|N_per_arm|max,574.0,fig_sensitivity.csv
+Local ward|all-comers|pct_events_already_OF0,47.0,fig_rule_main.csv
+Local ward|simulable rules|pct_events_already_OF0|min,48.0,fig_rule_main.csv
+Local ward|simulable rules|pct_events_already_OF0|max,71.3,fig_rule_main.csv
+Local ward|all-comers|pct_events_already_OF0_rule,,fig_rule_main.csv
+Local ward|all-comers|pct_flag_with_OF0_rule,,fig_rule_main.csv
+MIMIC-IV ICU|all-comers|pct_events_already_OF0,49.0,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0|min,49.3,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0|max,54.9,fig_rule_main.csv
+MIMIC-IV ICU|all-comers|pct_events_already_OF0_rule,87.1,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0_rule|min,87.3,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_events_already_OF0_rule|max,90.2,fig_rule_main.csv
+MIMIC-IV ICU|all-comers|pct_flag_with_OF0_rule,48.1,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag_with_OF0_rule|min,48.9,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|pct_flag_with_OF0_rule|max,69.1,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|n_per_arm ratio noOF24h/all|min,4.92,fig_rule_main.csv
+MIMIC-IV ICU|simulable rules|n_per_arm ratio noOF24h/all|max,5.52,fig_rule_main.csv
+eICU|all-comers|pct_events_already_OF0,57.4,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0|min,56.6,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0|max,65.3,fig_rule_main.csv
+eICU|all-comers|pct_events_already_OF0_rule,87.4,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0_rule|min,86.4,fig_rule_main.csv
+eICU|simulable rules|pct_events_already_OF0_rule|max,92.7,fig_rule_main.csv
+eICU|all-comers|pct_flag_with_OF0_rule,42.1,fig_rule_main.csv
+eICU|simulable rules|pct_flag_with_OF0_rule|min,47.6,fig_rule_main.csv
+eICU|simulable rules|pct_flag_with_OF0_rule|max,77.5,fig_rule_main.csv
+eICU|simulable rules|n_per_arm ratio noOF24h/all|min,4.8,fig_rule_main.csv
+eICU|simulable rules|n_per_arm ratio noOF24h/all|max,6.17,fig_rule_main.csv
+MIMIC-IV hospital|all-comers|pct_events_already_OF0,20.7,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0|min,25.5,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0|max,25.7,fig_rule_main.csv
+MIMIC-IV hospital|all-comers|pct_events_already_OF0_rule,69.2,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0_rule|min,78.2,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_events_already_OF0_rule|max,78.6,fig_rule_main.csv
+MIMIC-IV hospital|all-comers|pct_flag_with_OF0_rule,9.9,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag_with_OF0_rule|min,40.6,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|pct_flag_with_OF0_rule|max,41.2,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|n_per_arm ratio noOF24h/all|min,3.61,fig_rule_main.csv
+MIMIC-IV hospital|simulable rules|n_per_arm ratio noOF24h/all|max,3.65,fig_rule_main.csv
+Local ward|dilution phi=0.0|power_true|min,0.121,fig_dilution.csv
+Local ward|dilution phi=0.0|power_true|max,0.303,fig_dilution.csv
+Local ward|dilution phi=0.0|N_ratio|min,3.761,fig_dilution.csv
+Local ward|dilution phi=0.0|N_ratio|max,12.632,fig_dilution.csv
+Local ward|dilution phi=0.25|power_true|min,0.249,fig_dilution.csv
+Local ward|dilution phi=0.25|power_true|max,0.427,fig_dilution.csv
+Local ward|dilution phi=0.25|N_ratio|min,2.486,fig_dilution.csv
+Local ward|dilution phi=0.25|N_ratio|max,4.769,fig_dilution.csv
+Local ward|dilution phi=0.5|power_true|min,0.429,fig_dilution.csv
+Local ward|dilution phi=0.5|power_true|max,0.561,fig_dilution.csv
+Local ward|dilution phi=0.5|N_ratio|min,1.758,fig_dilution.csv
+Local ward|dilution phi=0.5|N_ratio|max,2.471,fig_dilution.csv
+Local ward|dilution phi=0.75|power_true|min,0.628,fig_dilution.csv
+Local ward|dilution phi=0.75|power_true|max,0.69,fig_dilution.csv
+Local ward|dilution phi=0.75|N_ratio|min,1.302,fig_dilution.csv
+Local ward|dilution phi=0.75|N_ratio|max,1.5,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|power_true|min,0.242,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|power_true|max,0.289,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|power_true_rule|min,0.046,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|power_true_rule|max,0.054,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|N_ratio|min,3.983,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.0|N_ratio|max,4.924,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|power_true|min,0.376,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|power_true|max,0.416,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|power_true_rule|min,0.146,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|power_true_rule|max,0.156,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|N_ratio|min,2.57,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.25|N_ratio|max,2.895,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|power_true|min,0.528,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|power_true|max,0.554,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|power_true_rule|min,0.335,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|power_true_rule|max,0.343,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|N_ratio|min,1.787,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.5|N_ratio|max,1.9,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|power_true|min,0.676,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|power_true|max,0.687,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|power_true_rule|min,0.582,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|power_true_rule|max,0.585,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|N_ratio|min,1.312,fig_dilution.csv
+MIMIC-IV ICU|dilution phi=0.75|N_ratio|max,1.343,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|power_true|min,0.541,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|power_true|max,0.592,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|power_true_rule|min,0.084,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|power_true_rule|max,0.129,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|N_ratio|min,1.634,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.0|N_ratio|max,1.844,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|power_true|min,0.613,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|power_true|max,0.649,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|power_true_rule|min,0.202,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|power_true_rule|max,0.256,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|N_ratio|min,1.43,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.25|N_ratio|max,1.555,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|power_true|min,0.681,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|power_true|max,0.703,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|power_true_rule|min,0.389,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|power_true_rule|max,0.434,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|N_ratio|min,1.261,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.5|N_ratio|max,1.329,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|power_true|min,0.744,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|power_true|max,0.754,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|power_true_rule|min,0.608,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|power_true_rule|max,0.63,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|N_ratio|min,1.12,fig_dilution.csv
+MIMIC-IV hospital|dilution phi=0.75|N_ratio|max,1.149,fig_dilution.csv
+eICU|dilution phi=0.0|power_true|min,0.16,fig_dilution.csv
+eICU|dilution phi=0.0|power_true|max,0.219,fig_dilution.csv
+eICU|dilution phi=0.0|power_true_rule|min,0.039,fig_dilution.csv
+eICU|dilution phi=0.0|power_true_rule|max,0.056,fig_dilution.csv
+eICU|dilution phi=0.0|N_ratio|min,5.58,fig_dilution.csv
+eICU|dilution phi=0.0|N_ratio|max,8.427,fig_dilution.csv
+eICU|dilution phi=0.25|power_true|min,0.294,fig_dilution.csv
+eICU|dilution phi=0.25|power_true|max,0.352,fig_dilution.csv
+eICU|dilution phi=0.25|power_true_rule|min,0.133,fig_dilution.csv
+eICU|dilution phi=0.25|power_true_rule|max,0.158,fig_dilution.csv
+eICU|dilution phi=0.25|N_ratio|min,3.138,fig_dilution.csv
+eICU|dilution phi=0.25|N_ratio|max,3.888,fig_dilution.csv
+eICU|dilution phi=0.5|power_true|min,0.467,fig_dilution.csv
+eICU|dilution phi=0.5|power_true|max,0.509,fig_dilution.csv
+eICU|dilution phi=0.5|power_true_rule|min,0.32,fig_dilution.csv
+eICU|dilution phi=0.5|power_true_rule|max,0.344,fig_dilution.csv
+eICU|dilution phi=0.5|N_ratio|min,1.997,fig_dilution.csv
+eICU|dilution phi=0.5|N_ratio|max,2.228,fig_dilution.csv
+eICU|dilution phi=0.75|power_true|min,0.647,fig_dilution.csv
+eICU|dilution phi=0.75|power_true|max,0.666,fig_dilution.csv
+eICU|dilution phi=0.75|power_true_rule|min,0.573,fig_dilution.csv
+eICU|dilution phi=0.75|power_true_rule|max,0.585,fig_dilution.csv
+eICU|dilution phi=0.75|N_ratio|min,1.375,fig_dilution.csv
+eICU|dilution phi=0.75|N_ratio|max,1.435,fig_dilution.csv
+trial layer|COX-2 inhibitors (AJG 2020)|Local ward|t0|phi=0.0|power,0.238,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|Local ward|t0|phi=0.25|power,0.406,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|Local ward|t0|phi=0.5|power,0.599,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|Local ward|t0|phi=0.75|power,0.776,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|rule window|phi=0.0|power,0.055,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|rule window|phi=0.25|power,0.179,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|rule window|phi=0.5|power,0.413,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|rule window|phi=0.75|power,0.696,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|t0|phi=0.0|power,0.345,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|t0|phi=0.25|power,0.502,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|t0|phi=0.5|power,0.662,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|MIMIC-IV ICU|t0|phi=0.75|power,0.801,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|rule window|phi=0.0|power,0.055,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|rule window|phi=0.25|power,0.178,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|rule window|phi=0.5|power,0.412,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|rule window|phi=0.75|power,0.696,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|t0|phi=0.0|power,0.257,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|t0|phi=0.25|power,0.423,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|t0|phi=0.5|power,0.611,fig_dilution_trials.csv
+trial layer|COX-2 inhibitors (AJG 2020)|eICU|t0|phi=0.75|power,0.781,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|Local ward|t0|phi=0.0|power,0.284,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|Local ward|t0|phi=0.25|power,0.406,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|Local ward|t0|phi=0.5|power,0.544,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|Local ward|t0|phi=0.75|power,0.681,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|rule window|phi=0.0|power,0.051,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|rule window|phi=0.25|power,0.142,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|rule window|phi=0.5|power,0.318,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|rule window|phi=0.75|power,0.564,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|t0|phi=0.0|power,0.265,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|t0|phi=0.25|power,0.39,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|t0|phi=0.5|power,0.532,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV ICU|t0|phi=0.75|power,0.675,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|rule window|phi=0.0|power,0.12,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|rule window|phi=0.25|power,0.24,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|rule window|phi=0.5|power,0.414,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|rule window|phi=0.75|power,0.617,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|t0|phi=0.0|power,0.577,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|t0|phi=0.25|power,0.637,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|t0|phi=0.5|power,0.696,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|MIMIC-IV hospital|t0|phi=0.75|power,0.751,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|rule window|phi=0.0|power,0.05,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|rule window|phi=0.25|power,0.14,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|rule window|phi=0.5|power,0.316,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|rule window|phi=0.75|power,0.563,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|t0|phi=0.0|power,0.195,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|t0|phi=0.25|power,0.323,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|t0|phi=0.5|power,0.482,fig_dilution_trials.csv
+trial layer|GOULASH (Gut 2026)|eICU|t0|phi=0.75|power,0.651,fig_dilution_trials.csv
+AUC|Local ward|Primary|APACHE II,0.808 (0.774-0.841),fig_roc_auc.csv
+AUC events|Local ward|Primary|APACHE II,200,fig_roc_auc.csv
+AUC|Local ward|Primary|Glasgow,0.743 (0.705-0.782),fig_roc_auc.csv
+AUC events|Local ward|Primary|Glasgow,200,fig_roc_auc.csv
+AUC|Local ward|Primary|BISAP,0.799 (0.767-0.832),fig_roc_auc.csv
+AUC events|Local ward|Primary|BISAP,200,fig_roc_auc.csv
+AUC|Local ward|Primary|SIRS,0.654 (0.613-0.696),fig_roc_auc.csv
+AUC events|Local ward|Primary|SIRS,200,fig_roc_auc.csv
+"AUC|Local ward|Primary, no OF at entry|APACHE II",0.752 (0.703-0.802),fig_roc_auc.csv
+"AUC events|Local ward|Primary, no OF at entry|APACHE II",106,fig_roc_auc.csv
+"AUC|Local ward|Primary, no OF at entry|Glasgow",0.650 (0.595-0.706),fig_roc_auc.csv
+"AUC events|Local ward|Primary, no OF at entry|Glasgow",106,fig_roc_auc.csv
+"AUC|Local ward|Primary, no OF at entry|BISAP",0.773 (0.727-0.820),fig_roc_auc.csv
+"AUC events|Local ward|Primary, no OF at entry|BISAP",106,fig_roc_auc.csv
+"AUC|Local ward|Primary, no OF at entry|SIRS",0.647 (0.592-0.703),fig_roc_auc.csv
+"AUC events|Local ward|Primary, no OF at entry|SIRS",106,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|Primary|APACHE II,0.859 (0.833-0.885),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|Primary|APACHE II,294,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|Primary|Glasgow,0.698 (0.661-0.734),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|Primary|Glasgow,294,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|Primary|BISAP,0.728 (0.695-0.761),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|Primary|BISAP,294,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|Primary|SIRS,0.629 (0.592-0.667),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|Primary|SIRS,294,fig_roc_auc.csv
+"AUC|MIMIC-IV ICU|Primary, no OF at entry|APACHE II",0.841 (0.803-0.880),fig_roc_auc.csv
+"AUC events|MIMIC-IV ICU|Primary, no OF at entry|APACHE II",150,fig_roc_auc.csv
+"AUC|MIMIC-IV ICU|Primary, no OF at entry|Glasgow",0.699 (0.651-0.748),fig_roc_auc.csv
+"AUC events|MIMIC-IV ICU|Primary, no OF at entry|Glasgow",150,fig_roc_auc.csv
+"AUC|MIMIC-IV ICU|Primary, no OF at entry|BISAP",0.704 (0.661-0.748),fig_roc_auc.csv
+"AUC events|MIMIC-IV ICU|Primary, no OF at entry|BISAP",150,fig_roc_auc.csv
+"AUC|MIMIC-IV ICU|Primary, no OF at entry|SIRS",0.582 (0.532-0.631),fig_roc_auc.csv
+"AUC events|MIMIC-IV ICU|Primary, no OF at entry|SIRS",150,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|New-onset OF|APACHE II,0.715 (0.620-0.809),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|New-onset OF|APACHE II,38,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|New-onset OF|Glasgow,0.678 (0.581-0.776),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|New-onset OF|Glasgow,38,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|New-onset OF|BISAP,0.648 (0.556-0.740),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|New-onset OF|BISAP,38,fig_roc_auc.csv
+AUC|MIMIC-IV ICU|New-onset OF|SIRS,0.531 (0.449-0.613),fig_roc_auc.csv
+AUC events|MIMIC-IV ICU|New-onset OF|SIRS,38,fig_roc_auc.csv
+AUC|eICU|Primary|APACHE II,0.820 (0.790-0.851),fig_roc_auc.csv
+AUC events|eICU|Primary|APACHE II,230,fig_roc_auc.csv
+AUC|eICU|Primary|Glasgow,0.735 (0.697-0.772),fig_roc_auc.csv
+AUC events|eICU|Primary|Glasgow,230,fig_roc_auc.csv
+AUC|eICU|Primary|BISAP,0.749 (0.715-0.783),fig_roc_auc.csv
+AUC events|eICU|Primary|BISAP,230,fig_roc_auc.csv
+AUC|eICU|Primary|SIRS,0.641 (0.602-0.681),fig_roc_auc.csv
+AUC events|eICU|Primary|SIRS,230,fig_roc_auc.csv
+"AUC|eICU|Primary, no OF at entry|APACHE II",0.800 (0.754-0.846),fig_roc_auc.csv
+"AUC events|eICU|Primary, no OF at entry|APACHE II",98,fig_roc_auc.csv
+"AUC|eICU|Primary, no OF at entry|Glasgow",0.713 (0.657-0.770),fig_roc_auc.csv
+"AUC events|eICU|Primary, no OF at entry|Glasgow",98,fig_roc_auc.csv
+"AUC|eICU|Primary, no OF at entry|BISAP",0.742 (0.694-0.790),fig_roc_auc.csv
+"AUC events|eICU|Primary, no OF at entry|BISAP",98,fig_roc_auc.csv
+"AUC|eICU|Primary, no OF at entry|SIRS",0.653 (0.597-0.708),fig_roc_auc.csv
+"AUC events|eICU|Primary, no OF at entry|SIRS",98,fig_roc_auc.csv
+AUC|eICU|New-onset OF|APACHE II,0.707 (0.618-0.796),fig_roc_auc.csv
+AUC events|eICU|New-onset OF|APACHE II,29,fig_roc_auc.csv
+AUC|eICU|New-onset OF|Glasgow,0.636 (0.530-0.741),fig_roc_auc.csv
+AUC events|eICU|New-onset OF|Glasgow,29,fig_roc_auc.csv
+AUC|eICU|New-onset OF|BISAP,0.696 (0.605-0.787),fig_roc_auc.csv
+AUC events|eICU|New-onset OF|BISAP,29,fig_roc_auc.csv
+AUC|eICU|New-onset OF|SIRS,0.665 (0.580-0.750),fig_roc_auc.csv
+AUC events|eICU|New-onset OF|SIRS,29,fig_roc_auc.csv
+AUC|ICU new-onset|all scores|min,0.531,fig_roc_auc.csv
+AUC|ICU new-onset|all scores|max,0.715,fig_roc_auc.csv
+sens6|eicu[OF0 rule window 24h]|pct_events_already_OF0|min,86.4,f*_sens.csv
+sens6|eicu[OF0 rule window 24h]|pct_events_already_OF0|max,92.7,f*_sens.csv
+sens6|eicu[OF0 rule window 24h]|PPV|min,27.5,f*_sens.csv
+sens6|eicu[OF0 rule window 24h]|PPV|max,51.7,f*_sens.csv
+sens6|eicu[S1 new-onset OF>24h]|pct_events_already_OF0|min,0.0,f*_sens.csv
+sens6|eicu[S1 new-onset OF>24h]|pct_events_already_OF0|max,0.0,f*_sens.csv
+sens6|eicu[S1 new-onset OF>24h]|PPV|min,3.3,f*_sens.csv
+sens6|eicu[S1 new-onset OF>24h]|PPV|max,3.9,f*_sens.csv
+sens6|eicu[S1+S2]|pct_events_already_OF0|min,0.0,f*_sens.csv
+sens6|eicu[S1+S2]|pct_events_already_OF0|max,0.0,f*_sens.csv
+sens6|eicu[S1+S2]|PPV|min,3.3,f*_sens.csv
+sens6|eicu[S1+S2]|PPV|max,4.3,f*_sens.csv
+sens6|eicu[S2 no CKD]|pct_events_already_OF0|min,53.9,f*_sens.csv
+sens6|eicu[S2 no CKD]|pct_events_already_OF0|max,64.4,f*_sens.csv
+sens6|eicu[S2 no CKD]|PPV|min,23.4,f*_sens.csv
+sens6|eicu[S2 no CKD]|PPV|max,47.9,f*_sens.csv
+sens6|eicu[organ-support proxy endpoint]|pct_events_already_OF0|min,56.4,f*_sens.csv
+sens6|eicu[organ-support proxy endpoint]|pct_events_already_OF0|max,65.0,f*_sens.csv
+sens6|eicu[organ-support proxy endpoint]|PPV|min,24.8,f*_sens.csv
+sens6|eicu[organ-support proxy endpoint]|PPV|max,48.8,f*_sens.csv
+"sens6|eicu[proxy endpoint, old OF0 24h]|pct_events_already_OF0|min",87.7,f*_sens.csv
+"sens6|eicu[proxy endpoint, old OF0 24h]|pct_events_already_OF0|max",94.0,f*_sens.csv
+"sens6|eicu[proxy endpoint, old OF0 24h]|PPV|min",24.8,f*_sens.csv
+"sens6|eicu[proxy endpoint, old OF0 24h]|PPV|max",48.8,f*_sens.csv
+sens6|local[CRP_measured]|pct_events_already_OF0|min,50.9,f*_sens.csv
+sens6|local[CRP_measured]|pct_events_already_OF0|max,69.4,f*_sens.csv
+sens6|local[CRP_measured]|PPV|min,28.1,f*_sens.csv
+sens6|local[CRP_measured]|PPV|max,60.3,f*_sens.csv
+sens6|local[PaO2_measured]|pct_events_already_OF0|min,53.2,f*_sens.csv
+sens6|local[PaO2_measured]|pct_events_already_OF0|max,71.0,f*_sens.csv
+sens6|local[PaO2_measured]|PPV|min,33.0,f*_sens.csv
+sens6|local[PaO2_measured]|PPV|max,58.6,f*_sens.csv
+sens6|local[old SAP grade]|pct_events_already_OF0|min,41.7,f*_sens.csv
+sens6|local[old SAP grade]|pct_events_already_OF0|max,67.6,f*_sens.csv
+sens6|local[old SAP grade]|PPV|min,34.1,f*_sens.csv
+sens6|local[old SAP grade]|PPV|max,62.1,f*_sens.csv
+sens6|local[persOF>=2d]|pct_events_already_OF0|min,47.4,f*_sens.csv
+sens6|local[persOF>=2d]|pct_events_already_OF0|max,70.4,f*_sens.csv
+sens6|local[persOF>=2d]|PPV|min,27.4,f*_sens.csv
+sens6|local[persOF>=2d]|PPV|max,59.1,f*_sens.csv
+sens6|mimic_hospital[OF0 rule window 24h]|pct_events_already_OF0|min,78.6,f*_sens.csv
+sens6|mimic_hospital[OF0 rule window 24h]|pct_events_already_OF0|max,78.6,f*_sens.csv
+sens6|mimic_hospital[OF0 rule window 24h]|PPV|min,39.0,f*_sens.csv
+sens6|mimic_hospital[OF0 rule window 24h]|PPV|max,39.0,f*_sens.csv
+sens6|mimic_hospital[S1 new-onset OF>24h]|pct_events_already_OF0|min,12.0,f*_sens.csv
+sens6|mimic_hospital[S1 new-onset OF>24h]|pct_events_already_OF0|max,12.0,f*_sens.csv
+sens6|mimic_hospital[S1 new-onset OF>24h]|PPV|min,10.4,f*_sens.csv
+sens6|mimic_hospital[S1 new-onset OF>24h]|PPV|max,10.4,f*_sens.csv
+sens6|mimic_hospital[S1+S2]|pct_events_already_OF0|min,12.9,f*_sens.csv
+sens6|mimic_hospital[S1+S2]|pct_events_already_OF0|max,12.9,f*_sens.csv
+sens6|mimic_hospital[S1+S2]|PPV|min,8.3,f*_sens.csv
+sens6|mimic_hospital[S1+S2]|PPV|max,8.3,f*_sens.csv
+sens6|mimic_hospital[S2 no CKD]|pct_events_already_OF0|min,30.8,f*_sens.csv
+sens6|mimic_hospital[S2 no CKD]|pct_events_already_OF0|max,30.8,f*_sens.csv
+sens6|mimic_hospital[S2 no CKD]|PPV|min,31.4,f*_sens.csv
+sens6|mimic_hospital[S2 no CKD]|PPV|max,31.4,f*_sens.csv
+sens6|mimic_icu[OF0 rule window 24h]|pct_events_already_OF0|min,87.3,f*_sens.csv
+sens6|mimic_icu[OF0 rule window 24h]|pct_events_already_OF0|max,90.2,f*_sens.csv
+sens6|mimic_icu[OF0 rule window 24h]|PPV|min,36.9,f*_sens.csv
+sens6|mimic_icu[OF0 rule window 24h]|PPV|max,54.6,f*_sens.csv
+sens6|mimic_icu[S1 new-onset OF>24h]|pct_events_already_OF0|min,0.0,f*_sens.csv
+sens6|mimic_icu[S1 new-onset OF>24h]|pct_events_already_OF0|max,0.0,f*_sens.csv
+sens6|mimic_icu[S1 new-onset OF>24h]|PPV|min,4.6,f*_sens.csv
+sens6|mimic_icu[S1 new-onset OF>24h]|PPV|max,6.0,f*_sens.csv
+sens6|mimic_icu[S1+S2]|pct_events_already_OF0|min,0.0,f*_sens.csv
+sens6|mimic_icu[S1+S2]|pct_events_already_OF0|max,0.0,f*_sens.csv
+sens6|mimic_icu[S1+S2]|PPV|min,4.2,f*_sens.csv
+sens6|mimic_icu[S1+S2]|PPV|max,5.4,f*_sens.csv
+sens6|mimic_icu[S2 no CKD]|pct_events_already_OF0|min,50.5,f*_sens.csv
+sens6|mimic_icu[S2 no CKD]|pct_events_already_OF0|max,55.9,f*_sens.csv
+sens6|mimic_icu[S2 no CKD]|PPV|min,31.5,f*_sens.csv
+sens6|mimic_icu[S2 no CKD]|PPV|max,49.2,f*_sens.csv
+sens6|mimic_icu[organ-support proxy endpoint]|pct_events_already_OF0|min,47.4,f*_sens.csv
+sens6|mimic_icu[organ-support proxy endpoint]|pct_events_already_OF0|max,53.4,f*_sens.csv
+sens6|mimic_icu[organ-support proxy endpoint]|PPV|min,39.3,f*_sens.csv
+sens6|mimic_icu[organ-support proxy endpoint]|PPV|max,56.7,f*_sens.csv
+"sens6|mimic_icu[proxy endpoint, old OF0 24h]|pct_events_already_OF0|min",81.6,f*_sens.csv
+"sens6|mimic_icu[proxy endpoint, old OF0 24h]|pct_events_already_OF0|max",87.4,f*_sens.csv
+"sens6|mimic_icu[proxy endpoint, old OF0 24h]|PPV|min",39.3,f*_sens.csv
+"sens6|mimic_icu[proxy endpoint, old OF0 24h]|PPV|max",56.7,f*_sens.csv
+judgement|local|share_t0 (95% CI),47.0 (40.2-53.9),f50_judgement.csv
+judgement|eicu|share_t0 (95% CI),57.4 (50.9-63.6),f50_judgement.csv
+judgement|mimic_icu|share_t0 (95% CI),49.0 (43.3-54.7),f50_judgement.csv

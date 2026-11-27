@@ -1,0 +1,237 @@
+﻿value,y,OF0,y_new,OF0_rule,n,db,score
+0.0,0,0,0,0,6,eicu,APACHE II
+2.0,0,0,0,0,14,eicu,APACHE II
+3.0,0,0,0,0,9,eicu,APACHE II
+4.0,0,0,0,0,18,eicu,APACHE II
+5.0,0,0,0,0,29,eicu,APACHE II
+5.0,0,0,0,1,1,eicu,APACHE II
+5.0,0,1,0,1,3,eicu,APACHE II
+5.0,1,0,1,0,1,eicu,APACHE II
+6.0,0,0,0,0,34,eicu,APACHE II
+6.0,0,0,0,1,3,eicu,APACHE II
+6.0,0,1,0,1,2,eicu,APACHE II
+6.0,1,0,1,0,1,eicu,APACHE II
+6.0,1,1,0,1,1,eicu,APACHE II
+7.0,0,0,0,0,35,eicu,APACHE II
+7.0,0,0,0,1,3,eicu,APACHE II
+7.0,0,1,0,1,3,eicu,APACHE II
+7.0,1,1,0,1,1,eicu,APACHE II
+8.0,0,0,0,0,30,eicu,APACHE II
+8.0,0,0,0,1,1,eicu,APACHE II
+8.0,0,1,0,1,3,eicu,APACHE II
+8.0,1,0,0,1,1,eicu,APACHE II
+9.0,0,0,0,0,56,eicu,APACHE II
+9.0,0,0,0,1,1,eicu,APACHE II
+9.0,0,1,0,1,7,eicu,APACHE II
+9.0,1,0,0,1,1,eicu,APACHE II
+9.0,1,0,1,0,3,eicu,APACHE II
+10.0,0,0,0,0,54,eicu,APACHE II
+10.0,0,0,0,1,5,eicu,APACHE II
+10.0,0,1,0,1,10,eicu,APACHE II
+10.0,1,0,0,1,4,eicu,APACHE II
+10.0,1,1,0,1,6,eicu,APACHE II
+11.0,0,0,0,0,52,eicu,APACHE II
+11.0,0,0,0,1,4,eicu,APACHE II
+11.0,0,1,0,1,9,eicu,APACHE II
+11.0,1,0,0,1,2,eicu,APACHE II
+11.0,1,0,1,0,5,eicu,APACHE II
+11.0,1,1,0,1,2,eicu,APACHE II
+12.0,0,0,0,0,30,eicu,APACHE II
+12.0,0,0,0,1,7,eicu,APACHE II
+12.0,0,1,0,1,7,eicu,APACHE II
+12.0,1,0,0,1,2,eicu,APACHE II
+12.0,1,0,1,0,4,eicu,APACHE II
+12.0,1,1,0,1,8,eicu,APACHE II
+13.0,0,0,0,0,38,eicu,APACHE II
+13.0,0,0,0,1,5,eicu,APACHE II
+13.0,0,1,0,1,8,eicu,APACHE II
+13.0,1,0,0,1,6,eicu,APACHE II
+13.0,1,0,1,0,3,eicu,APACHE II
+13.0,1,1,0,1,3,eicu,APACHE II
+14.0,0,0,0,0,34,eicu,APACHE II
+14.0,0,0,0,1,3,eicu,APACHE II
+14.0,0,1,0,1,9,eicu,APACHE II
+14.0,1,0,0,1,4,eicu,APACHE II
+14.0,1,0,1,0,1,eicu,APACHE II
+14.0,1,1,0,1,5,eicu,APACHE II
+15.0,0,0,0,0,16,eicu,APACHE II
+15.0,0,0,0,1,6,eicu,APACHE II
+15.0,0,1,0,1,9,eicu,APACHE II
+15.0,1,0,0,1,3,eicu,APACHE II
+15.0,1,0,1,0,2,eicu,APACHE II
+15.0,1,1,0,1,5,eicu,APACHE II
+16.0,0,0,0,0,24,eicu,APACHE II
+16.0,0,0,0,1,3,eicu,APACHE II
+16.0,0,1,0,1,7,eicu,APACHE II
+16.0,1,0,0,1,5,eicu,APACHE II
+16.0,1,0,1,0,4,eicu,APACHE II
+16.0,1,1,0,1,6,eicu,APACHE II
+17.0,0,0,0,0,10,eicu,APACHE II
+17.0,0,0,0,1,4,eicu,APACHE II
+17.0,0,1,0,1,10,eicu,APACHE II
+17.0,1,0,0,1,5,eicu,APACHE II
+17.0,1,1,0,1,9,eicu,APACHE II
+18.0,0,0,0,0,11,eicu,APACHE II
+18.0,0,0,0,1,4,eicu,APACHE II
+18.0,0,1,0,1,6,eicu,APACHE II
+18.0,1,0,0,1,4,eicu,APACHE II
+18.0,1,0,1,0,2,eicu,APACHE II
+18.0,1,1,0,1,8,eicu,APACHE II
+19.0,0,0,0,0,8,eicu,APACHE II
+19.0,0,0,0,1,4,eicu,APACHE II
+19.0,0,1,0,1,7,eicu,APACHE II
+19.0,1,0,0,1,4,eicu,APACHE II
+19.0,1,0,1,0,1,eicu,APACHE II
+19.0,1,1,0,1,6,eicu,APACHE II
+20.0,0,0,0,0,4,eicu,APACHE II
+20.0,0,0,0,1,2,eicu,APACHE II
+20.0,0,1,0,1,6,eicu,APACHE II
+20.0,1,0,0,1,1,eicu,APACHE II
+20.0,1,0,1,0,2,eicu,APACHE II
+20.0,1,1,0,1,3,eicu,APACHE II
+21.0,0,0,0,0,2,eicu,APACHE II
+21.0,0,0,0,1,7,eicu,APACHE II
+21.0,0,1,0,1,3,eicu,APACHE II
+21.0,1,0,0,1,5,eicu,APACHE II
+21.0,1,1,0,1,7,eicu,APACHE II
+22.0,0,0,0,0,1,eicu,APACHE II
+22.0,0,0,0,1,3,eicu,APACHE II
+22.0,0,1,0,1,6,eicu,APACHE II
+22.0,1,0,0,1,3,eicu,APACHE II
+22.0,1,1,0,1,5,eicu,APACHE II
+23.0,0,0,0,1,1,eicu,APACHE II
+23.0,0,1,0,1,3,eicu,APACHE II
+23.0,1,0,0,1,4,eicu,APACHE II
+23.0,1,1,0,1,9,eicu,APACHE II
+24.0,0,1,0,1,3,eicu,APACHE II
+24.0,1,0,0,1,3,eicu,APACHE II
+24.0,1,1,0,1,9,eicu,APACHE II
+25.0,0,1,0,1,2,eicu,APACHE II
+25.0,1,0,0,1,1,eicu,APACHE II
+25.0,1,1,0,1,3,eicu,APACHE II
+26.0,0,0,0,1,1,eicu,APACHE II
+26.0,0,1,0,1,1,eicu,APACHE II
+26.0,1,1,0,1,8,eicu,APACHE II
+27.0,0,0,0,0,1,eicu,APACHE II
+27.0,0,1,0,1,1,eicu,APACHE II
+27.0,1,1,0,1,4,eicu,APACHE II
+28.0,1,0,0,1,1,eicu,APACHE II
+28.0,1,1,0,1,1,eicu,APACHE II
+29.0,1,0,0,1,3,eicu,APACHE II
+29.0,1,1,0,1,2,eicu,APACHE II
+30.0,1,0,0,1,2,eicu,APACHE II
+30.0,1,1,0,1,2,eicu,APACHE II
+31.0,1,0,0,1,1,eicu,APACHE II
+31.0,1,1,0,1,5,eicu,APACHE II
+32.0,0,1,0,1,1,eicu,APACHE II
+32.0,1,0,0,1,1,eicu,APACHE II
+32.0,1,1,0,1,4,eicu,APACHE II
+33.0,1,0,0,1,1,eicu,APACHE II
+33.0,1,1,0,1,1,eicu,APACHE II
+34.0,1,1,0,1,2,eicu,APACHE II
+36.0,0,1,0,1,1,eicu,APACHE II
+36.0,1,0,0,1,1,eicu,APACHE II
+36.0,1,1,0,1,1,eicu,APACHE II
+37.0,1,0,0,1,1,eicu,APACHE II
+37.0,1,1,0,1,2,eicu,APACHE II
+38.0,1,1,0,1,1,eicu,APACHE II
+41.0,1,1,0,1,1,eicu,APACHE II
+42.0,1,1,0,1,1,eicu,APACHE II
+43.0,1,1,0,1,1,eicu,APACHE II
+0.0,0,0,0,0,48,eicu,SIRS
+0.0,0,0,0,1,3,eicu,SIRS
+0.0,0,1,0,1,5,eicu,SIRS
+0.0,1,0,0,1,5,eicu,SIRS
+0.0,1,0,1,0,1,eicu,SIRS
+0.0,1,1,0,1,7,eicu,SIRS
+1.0,0,0,0,0,133,eicu,SIRS
+1.0,0,0,0,1,12,eicu,SIRS
+1.0,0,1,0,1,17,eicu,SIRS
+1.0,1,0,0,1,5,eicu,SIRS
+1.0,1,0,1,0,1,eicu,SIRS
+1.0,1,1,0,1,13,eicu,SIRS
+2.0,0,0,0,0,175,eicu,SIRS
+2.0,0,0,0,1,27,eicu,SIRS
+2.0,0,1,0,1,55,eicu,SIRS
+2.0,1,0,0,1,20,eicu,SIRS
+2.0,1,0,1,0,12,eicu,SIRS
+2.0,1,1,0,1,39,eicu,SIRS
+3.0,0,0,0,0,146,eicu,SIRS
+3.0,0,0,0,1,22,eicu,SIRS
+3.0,0,1,0,1,45,eicu,SIRS
+3.0,1,0,0,1,31,eicu,SIRS
+3.0,1,0,1,0,13,eicu,SIRS
+3.0,1,1,0,1,54,eicu,SIRS
+4.0,0,0,0,0,14,eicu,SIRS
+4.0,0,0,0,1,4,eicu,SIRS
+4.0,0,1,0,1,5,eicu,SIRS
+4.0,1,0,0,1,8,eicu,SIRS
+4.0,1,0,1,0,2,eicu,SIRS
+4.0,1,1,0,1,19,eicu,SIRS
+0.0,0,0,0,0,62,eicu,Glasgow
+0.0,0,0,0,1,1,eicu,Glasgow
+0.0,0,1,0,1,1,eicu,Glasgow
+0.0,1,0,0,1,1,eicu,Glasgow
+0.0,1,0,1,0,1,eicu,Glasgow
+0.0,1,1,0,1,2,eicu,Glasgow
+1.0,0,0,0,0,112,eicu,Glasgow
+1.0,0,0,0,1,12,eicu,Glasgow
+1.0,0,1,0,1,18,eicu,Glasgow
+1.0,1,0,0,1,6,eicu,Glasgow
+1.0,1,0,1,0,5,eicu,Glasgow
+1.0,1,1,0,1,8,eicu,Glasgow
+2.0,0,0,0,0,182,eicu,Glasgow
+2.0,0,0,0,1,15,eicu,Glasgow
+2.0,0,1,0,1,27,eicu,Glasgow
+2.0,1,0,0,1,11,eicu,Glasgow
+2.0,1,0,1,0,8,eicu,Glasgow
+2.0,1,1,0,1,15,eicu,Glasgow
+3.0,0,0,0,0,112,eicu,Glasgow
+3.0,0,0,0,1,23,eicu,Glasgow
+3.0,0,1,0,1,36,eicu,Glasgow
+3.0,1,0,0,1,19,eicu,Glasgow
+3.0,1,0,1,0,8,eicu,Glasgow
+3.0,1,1,0,1,31,eicu,Glasgow
+4.0,0,0,0,0,43,eicu,Glasgow
+4.0,0,0,0,1,13,eicu,Glasgow
+4.0,0,1,0,1,31,eicu,Glasgow
+4.0,1,0,0,1,21,eicu,Glasgow
+4.0,1,0,1,0,5,eicu,Glasgow
+4.0,1,1,0,1,43,eicu,Glasgow
+5.0,0,0,0,0,5,eicu,Glasgow
+5.0,0,0,0,1,4,eicu,Glasgow
+5.0,0,1,0,1,12,eicu,Glasgow
+5.0,1,0,0,1,8,eicu,Glasgow
+5.0,1,0,1,0,2,eicu,Glasgow
+5.0,1,1,0,1,25,eicu,Glasgow
+6.0,0,1,0,1,2,eicu,Glasgow
+6.0,1,0,0,1,3,eicu,Glasgow
+6.0,1,1,0,1,8,eicu,Glasgow
+0.0,0,0,0,0,107,eicu,BISAP
+0.0,0,0,0,1,3,eicu,BISAP
+0.0,0,1,0,1,2,eicu,BISAP
+0.0,1,0,1,0,1,eicu,BISAP
+0.0,1,1,0,1,3,eicu,BISAP
+1.0,0,0,0,0,223,eicu,BISAP
+1.0,0,0,0,1,18,eicu,BISAP
+1.0,0,1,0,1,30,eicu,BISAP
+1.0,1,0,0,1,13,eicu,BISAP
+1.0,1,0,1,0,9,eicu,BISAP
+1.0,1,1,0,1,14,eicu,BISAP
+2.0,0,0,0,0,141,eicu,BISAP
+2.0,0,0,0,1,20,eicu,BISAP
+2.0,0,1,0,1,51,eicu,BISAP
+2.0,1,0,0,1,22,eicu,BISAP
+2.0,1,0,1,0,10,eicu,BISAP
+2.0,1,1,0,1,34,eicu,BISAP
+3.0,0,0,0,0,35,eicu,BISAP
+3.0,0,0,0,1,22,eicu,BISAP
+3.0,0,1,0,1,36,eicu,BISAP
+3.0,1,0,0,1,26,eicu,BISAP
+3.0,1,0,1,0,9,eicu,BISAP
+3.0,1,1,0,1,62,eicu,BISAP
+4.0,0,0,0,0,10,eicu,BISAP
+4.0,0,0,0,1,5,eicu,BISAP
+4.0,0,1,0,1,8,eicu,BISAP
+4.0,1,0,0,1,8,eicu,BISAP
+4.0,1,1,0,1,19,eicu,BISAP

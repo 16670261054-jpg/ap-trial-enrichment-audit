@@ -1,0 +1,83 @@
+{
+ "audit": {
+  "N": 941,
+  "hosp_mort": 62,
+  "CRP_measured": 36,
+  "resp_OF": 79,
+  "cv_OF": 53,
+  "renal_OF": 129,
+  "SAP_proxy": 230,
+  "OF0_pao2": 93,
+  "OF0_scr": 231,
+  "OF0_vent": 192,
+  "OF0_vaso": 99,
+  "OF0_any": 259,
+  "OF0_and_event": 132,
+  "proxy_SAP": 210,
+  "proxy_OF0_24h": 391,
+  "endpoint": "Marshall persistent OF (>=3 consecutive ICU days or in-hospital death with OF)",
+  "M_persOF": 230,
+  "M_pers_resp": 113,
+  "M_pers_cv": 58,
+  "M_pers_renal": 128,
+  "M_death_with_OF": 61,
+  "M_OF0_t0": 259,
+  "M_OF0_rule": 396,
+  "M_OF0_t0_and_event": 132,
+  "M_OF0_rule_and_event": 201,
+  "M_patients_with_ABG": 446,
+  "M_events_proxy_and_marshall": 203,
+  "APACHE_chronic_any": 51,
+  "APACHE_predvar_available": 899,
+  "events_missed_by_all_core_rules": 1,
+  "n_hospitals": 161,
+  "S1_newOF": 29,
+  "S1_resp": 12,
+  "S1_cv": 15,
+  "S1_renal": 15,
+  "S1_newOF_in_noOF0": 29,
+  "S2_CKD_excluded": 111
+ },
+ "score_distribution": {
+  "APACHE2": {
+   "count": 941.0,
+   "mean": 13.47,
+   "std": 6.77,
+   "min": 0.0,
+   "25%": 9.0,
+   "50%": 12.0,
+   "75%": 17.0,
+   "max": 43.0
+  },
+  "SIRS": {
+   "count": 941.0,
+   "mean": 2.1,
+   "std": 1.01,
+   "min": 0.0,
+   "25%": 1.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 4.0
+  },
+  "Glasgow7": {
+   "count": 941.0,
+   "mean": 2.49,
+   "std": 1.37,
+   "min": 0.0,
+   "25%": 2.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 6.0
+  },
+  "BISAP4": {
+   "count": 941.0,
+   "mean": 1.74,
+   "std": 1.08,
+   "min": 0.0,
+   "25%": 1.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 4.0
+  }
+ }
+}

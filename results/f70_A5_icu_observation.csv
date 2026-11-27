@@ -1,0 +1,65 @@
+﻿cohort,item,n,denom,s_t0,s_24h
+MIMIC-IV ICU,any OF in 14 d,455,824,,
+MIMIC-IV ICU,"non-event OF, discharged alive before day 3 of OF",81,455,,
+MIMIC-IV ICU,events via death only,30,294,,
+MIMIC-IV ICU,"events via death only, death <72 h after first OF",25,294,,
+MIMIC-IV ICU,sens|main|All-comers,294,824,0.4897959183673469,0.8707482993197279
+MIMIC-IV ICU,sens|main|APACHE II ≥8,291,824,0.4948453608247423,0.8797250859106529
+MIMIC-IV ICU,sens|main|SIRS ≥2,276,824,0.5108695652173914,0.8731884057971014
+MIMIC-IV ICU,sens|main|BISAP ≥3,184,824,0.5489130434782609,0.9021739130434783
+MIMIC-IV ICU,sens|main|Glasgow ≥3,174,824,0.5114942528735632,0.8850574712643678
+MIMIC-IV ICU,sens|main|PYTHON/APEC rule,291,824,0.4948453608247423,0.8797250859106529
+MIMIC-IV ICU,sens|main|COX-2 trial rule,292,824,0.4931506849315068,0.8767123287671232
+MIMIC-IV ICU,sens|exclude unobservable non-events|All-comers,294,743,0.4897959183673469,0.8707482993197279
+MIMIC-IV ICU,sens|exclude unobservable non-events|APACHE II ≥8,291,743,0.4948453608247423,0.8797250859106529
+MIMIC-IV ICU,sens|exclude unobservable non-events|SIRS ≥2,276,743,0.5108695652173914,0.8731884057971014
+MIMIC-IV ICU,sens|exclude unobservable non-events|BISAP ≥3,184,743,0.5489130434782609,0.9021739130434783
+MIMIC-IV ICU,sens|exclude unobservable non-events|Glasgow ≥3,174,743,0.5114942528735632,0.8850574712643678
+MIMIC-IV ICU,sens|exclude unobservable non-events|PYTHON/APEC rule,291,743,0.4948453608247423,0.8797250859106529
+MIMIC-IV ICU,sens|exclude unobservable non-events|COX-2 trial rule,292,743,0.4931506849315068,0.8767123287671232
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|All-comers,264,824,0.4962121212121212,0.8825757575757576
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|APACHE II ≥8,261,824,0.5019157088122606,0.89272030651341
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|SIRS ≥2,246,824,0.5203252032520326,0.8861788617886179
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|BISAP ≥3,159,824,0.5534591194968553,0.9119496855345912
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|Glasgow ≥3,154,824,0.5194805194805194,0.8961038961038961
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|PYTHON/APEC rule,261,824,0.5019157088122606,0.89272030651341
+MIMIC-IV ICU,sens|death-only events reclassified as non-events|COX-2 trial rule,262,824,0.5,0.8893129770992366
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|All-comers,269,718,0.49070631970260226,0.8736059479553904
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|APACHE II ≥8,266,718,0.49624060150375937,0.8834586466165414
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|SIRS ≥2,251,718,0.5139442231075697,0.8764940239043825
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|BISAP ≥3,162,718,0.5493827160493827,0.9012345679012346
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|Glasgow ≥3,156,718,0.5128205128205128,0.8846153846153846
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|PYTHON/APEC rule,266,718,0.49624060150375937,0.8834586466165414
+MIMIC-IV ICU,sens|exclude unobservable + early-death-only|COX-2 trial rule,267,718,0.4943820224719101,0.8801498127340824
+eICU,any OF in 14 d,458,941,,
+eICU,"non-event OF, discharged alive before day 3 of OF",110,458,,
+eICU,events via death only,26,230,,
+eICU,"events via death only, death <72 h after first OF",20,230,,
+eICU,sens|main|All-comers,230,941,0.5739130434782609,0.8739130434782608
+eICU,sens|main|APACHE II ≥8,226,941,0.5752212389380531,0.8805309734513275
+eICU,sens|main|SIRS ≥2,198,941,0.5656565656565656,0.8636363636363636
+eICU,sens|main|BISAP ≥3,124,941,0.6532258064516129,0.9274193548387096
+eICU,sens|main|Glasgow ≥3,173,941,0.6184971098265896,0.9132947976878613
+eICU,sens|main|PYTHON/APEC rule,227,941,0.5770925110132159,0.8810572687224669
+eICU,sens|main|COX-2 trial rule,228,941,0.5789473684210527,0.881578947368421
+eICU,sens|exclude unobservable non-events|All-comers,230,831,0.5739130434782609,0.8739130434782608
+eICU,sens|exclude unobservable non-events|APACHE II ≥8,226,831,0.5752212389380531,0.8805309734513275
+eICU,sens|exclude unobservable non-events|SIRS ≥2,198,831,0.5656565656565656,0.8636363636363636
+eICU,sens|exclude unobservable non-events|BISAP ≥3,124,831,0.6532258064516129,0.9274193548387096
+eICU,sens|exclude unobservable non-events|Glasgow ≥3,173,831,0.6184971098265896,0.9132947976878613
+eICU,sens|exclude unobservable non-events|PYTHON/APEC rule,227,831,0.5770925110132159,0.8810572687224669
+eICU,sens|exclude unobservable non-events|COX-2 trial rule,228,831,0.5789473684210527,0.881578947368421
+eICU,sens|death-only events reclassified as non-events|All-comers,204,941,0.5882352941176471,0.8823529411764706
+eICU,sens|death-only events reclassified as non-events|APACHE II ≥8,201,941,0.5920398009950248,0.8905472636815921
+eICU,sens|death-only events reclassified as non-events|SIRS ≥2,176,941,0.5852272727272727,0.875
+eICU,sens|death-only events reclassified as non-events|BISAP ≥3,109,941,0.6880733944954128,0.9357798165137615
+eICU,sens|death-only events reclassified as non-events|Glasgow ≥3,155,941,0.6516129032258065,0.9225806451612903
+eICU,sens|death-only events reclassified as non-events|PYTHON/APEC rule,202,941,0.594059405940594,0.8910891089108911
+eICU,sens|death-only events reclassified as non-events|COX-2 trial rule,202,941,0.594059405940594,0.8910891089108911
+eICU,sens|exclude unobservable + early-death-only|All-comers,210,811,0.5857142857142857,0.8714285714285714
+eICU,sens|exclude unobservable + early-death-only|APACHE II ≥8,206,811,0.587378640776699,0.8786407766990292
+eICU,sens|exclude unobservable + early-death-only|SIRS ≥2,180,811,0.5777777777777777,0.8611111111111112
+eICU,sens|exclude unobservable + early-death-only|BISAP ≥3,109,811,0.6880733944954128,0.9357798165137615
+eICU,sens|exclude unobservable + early-death-only|Glasgow ≥3,157,811,0.643312101910828,0.910828025477707
+eICU,sens|exclude unobservable + early-death-only|PYTHON/APEC rule,207,811,0.5893719806763285,0.8792270531400966
+eICU,sens|exclude unobservable + early-death-only|COX-2 trial rule,208,811,0.5913461538461539,0.8798076923076923

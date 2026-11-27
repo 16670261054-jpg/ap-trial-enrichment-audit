@@ -1,0 +1,7 @@
+﻿trial,pmid,measure,control,intervention
+COX-2 (Gut),40301118,Organ failure at enrolment,73.0,78.2
+APEC,32682482,Organ failure (Marshall ≥2),22.0,25.0
+PYTHON,25409371,Respiratory failure,26.0,30.0
+TRACE,35713670,Mechanical ventilation,27.2,24.8
+CARPO,41938843,Respiratory failure,11.3,
+Ketorolac,34996820,Organ failure at admission,7.0,7.0

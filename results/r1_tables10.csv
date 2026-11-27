@@ -1,0 +1,18 @@
+﻿Cohort,Item or analysis,n/N,"Share with OF by t0, % (range over rules)","Share with OF by 24 h, %"
+MIMIC-IV ICU,"non-event OF, discharged alive before day 3 of OF",81/455,,
+MIMIC-IV ICU,events via death only,30/294,,
+MIMIC-IV ICU,"events via death only, death <72 h after first OF",25/294,,
+MIMIC-IV ICU,Six rules: main,,49.3 to 54.9,87.3 to 90.2
+MIMIC-IV ICU,Six rules: exclude unobservable non-events,,49.3 to 54.9,87.3 to 90.2
+MIMIC-IV ICU,Six rules: death-only events reclassified as non-events,,50.0 to 55.3,88.6 to 91.2
+MIMIC-IV ICU,Six rules: exclude unobservable + early-death-only,,49.4 to 54.9,87.6 to 90.1
+MIMIC-IV ICU,Six rules: organ-support end point,,47.4 to 53.4,83.7 to 88.0
+eICU,"non-event OF, discharged alive before day 3 of OF",110/458,,
+eICU,events via death only,26/230,,
+eICU,"events via death only, death <72 h after first OF",20/230,,
+eICU,Six rules: main,,56.6 to 65.3,86.4 to 92.7
+eICU,Six rules: exclude unobservable non-events,,56.6 to 65.3,86.4 to 92.7
+eICU,Six rules: death-only events reclassified as non-events,,58.5 to 68.8,87.5 to 93.6
+eICU,Six rules: exclude unobservable + early-death-only,,57.8 to 68.8,86.1 to 93.6
+eICU,Six rules: organ-support end point,,56.4 to 65.0,87.7 to 94.0
+MIMIC-IV hospital,All patients: organ-support end point,,20.7,69.2

@@ -1,0 +1,134 @@
+﻿value,y,OF0,n,db,score
+0.0,0,0,133,local,APACHE II
+0.0,0,1,2,local,APACHE II
+0.0,1,0,4,local,APACHE II
+1.0,0,0,65,local,APACHE II
+1.0,0,1,1,local,APACHE II
+1.0,1,1,1,local,APACHE II
+2.0,0,0,148,local,APACHE II
+2.0,0,1,1,local,APACHE II
+2.0,1,0,3,local,APACHE II
+3.0,0,0,117,local,APACHE II
+3.0,0,1,2,local,APACHE II
+3.0,1,0,9,local,APACHE II
+4.0,0,0,125,local,APACHE II
+4.0,0,1,4,local,APACHE II
+4.0,1,0,6,local,APACHE II
+4.0,1,1,2,local,APACHE II
+5.0,0,0,127,local,APACHE II
+5.0,0,1,5,local,APACHE II
+5.0,1,0,12,local,APACHE II
+5.0,1,1,2,local,APACHE II
+6.0,0,0,94,local,APACHE II
+6.0,0,1,16,local,APACHE II
+6.0,1,0,11,local,APACHE II
+6.0,1,1,1,local,APACHE II
+7.0,0,0,86,local,APACHE II
+7.0,0,1,8,local,APACHE II
+7.0,1,0,7,local,APACHE II
+7.0,1,1,9,local,APACHE II
+8.0,0,0,47,local,APACHE II
+8.0,0,1,17,local,APACHE II
+8.0,1,0,11,local,APACHE II
+8.0,1,1,12,local,APACHE II
+9.0,0,0,35,local,APACHE II
+9.0,0,1,7,local,APACHE II
+9.0,1,0,8,local,APACHE II
+9.0,1,1,12,local,APACHE II
+10.0,0,0,33,local,APACHE II
+10.0,0,1,6,local,APACHE II
+10.0,1,0,14,local,APACHE II
+10.0,1,1,5,local,APACHE II
+11.0,0,0,23,local,APACHE II
+11.0,0,1,9,local,APACHE II
+11.0,1,0,5,local,APACHE II
+11.0,1,1,6,local,APACHE II
+12.0,0,0,6,local,APACHE II
+12.0,0,1,3,local,APACHE II
+12.0,1,0,7,local,APACHE II
+12.0,1,1,8,local,APACHE II
+13.0,0,0,3,local,APACHE II
+13.0,0,1,5,local,APACHE II
+13.0,1,0,4,local,APACHE II
+13.0,1,1,8,local,APACHE II
+14.0,0,0,3,local,APACHE II
+14.0,0,1,3,local,APACHE II
+14.0,1,0,4,local,APACHE II
+14.0,1,1,7,local,APACHE II
+15.0,0,1,2,local,APACHE II
+15.0,1,1,5,local,APACHE II
+16.0,0,0,1,local,APACHE II
+16.0,0,1,2,local,APACHE II
+16.0,1,1,8,local,APACHE II
+17.0,0,0,1,local,APACHE II
+17.0,0,1,3,local,APACHE II
+17.0,1,0,1,local,APACHE II
+17.0,1,1,1,local,APACHE II
+18.0,1,1,4,local,APACHE II
+19.0,1,1,2,local,APACHE II
+22.0,1,1,1,local,APACHE II
+0.0,0,0,372,local,SIRS
+0.0,0,1,23,local,SIRS
+0.0,1,0,22,local,SIRS
+0.0,1,1,18,local,SIRS
+1.0,0,0,343,local,SIRS
+1.0,0,1,36,local,SIRS
+1.0,1,0,20,local,SIRS
+1.0,1,1,17,local,SIRS
+2.0,0,0,221,local,SIRS
+2.0,0,1,21,local,SIRS
+2.0,1,0,39,local,SIRS
+2.0,1,1,29,local,SIRS
+3.0,0,0,99,local,SIRS
+3.0,0,1,14,local,SIRS
+3.0,1,0,24,local,SIRS
+3.0,1,1,28,local,SIRS
+4.0,0,0,12,local,SIRS
+4.0,0,1,2,local,SIRS
+4.0,1,0,1,local,SIRS
+4.0,1,1,2,local,SIRS
+0.0,0,0,372,local,Glasgow
+0.0,0,1,5,local,Glasgow
+0.0,1,0,21,local,Glasgow
+0.0,1,1,2,local,Glasgow
+1.0,0,0,385,local,Glasgow
+1.0,0,1,32,local,Glasgow
+1.0,1,0,28,local,Glasgow
+1.0,1,1,10,local,Glasgow
+2.0,0,0,190,local,Glasgow
+2.0,0,1,24,local,Glasgow
+2.0,1,0,30,local,Glasgow
+2.0,1,1,15,local,Glasgow
+3.0,0,0,84,local,Glasgow
+3.0,0,1,23,local,Glasgow
+3.0,1,0,23,local,Glasgow
+3.0,1,1,28,local,Glasgow
+4.0,0,0,16,local,Glasgow
+4.0,0,1,9,local,Glasgow
+4.0,1,0,4,local,Glasgow
+4.0,1,1,25,local,Glasgow
+5.0,0,1,3,local,Glasgow
+5.0,1,1,12,local,Glasgow
+6.0,1,1,2,local,Glasgow
+0.0,0,0,402,local,BISAP
+0.0,0,1,22,local,BISAP
+0.0,1,0,9,local,BISAP
+0.0,1,1,3,local,BISAP
+1.0,0,0,401,local,BISAP
+1.0,0,1,34,local,BISAP
+1.0,1,0,26,local,BISAP
+1.0,1,1,15,local,BISAP
+2.0,0,0,202,local,BISAP
+2.0,0,1,25,local,BISAP
+2.0,1,0,37,local,BISAP
+2.0,1,1,35,local,BISAP
+3.0,0,0,37,local,BISAP
+3.0,0,1,14,local,BISAP
+3.0,1,0,30,local,BISAP
+3.0,1,1,27,local,BISAP
+4.0,0,0,5,local,BISAP
+4.0,1,0,3,local,BISAP
+4.0,1,1,13,local,BISAP
+5.0,0,1,1,local,BISAP
+5.0,1,0,1,local,BISAP
+5.0,1,1,1,local,BISAP

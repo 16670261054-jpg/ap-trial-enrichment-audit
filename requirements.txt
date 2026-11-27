@@ -1,0 +1,9 @@
+python>=3.11
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+openpyxl
+python-docx
+# R 4.6: ggplot2 data.table patchwork scales stringr ggrepel ggdist ggh4x pROC

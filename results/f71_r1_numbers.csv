@@ -1,0 +1,76 @@
+﻿key,value,source
+A1|ICU|boundary 1h|min,49.3,f70_A1_boundaries.csv
+A1|ICU|boundary 1h|max,65.3,f70_A1_boundaries.csv
+A1|ICU|boundary 6h|min,71.2,f70_A1_boundaries.csv
+A1|ICU|boundary 6h|max,81.5,f70_A1_boundaries.csv
+A1|ICU|boundary 12h|min,79.3,f70_A1_boundaries.csv
+A1|ICU|boundary 12h|max,87.9,f70_A1_boundaries.csv
+A1|ICU|boundary 24h|min,86.4,f70_A1_boundaries.csv
+A1|ICU|boundary 24h|max,92.7,f70_A1_boundaries.csv
+A2|phi_for_power_ge50|t0|min,0.4,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge50|t0|max,0.6,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge70|t0|min,0.8,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge70|t0|max,0.9,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge50|24h|min,0.7,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge50|24h|max,0.7,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge70|24h|min,0.9,f70_A2_phi_threshold.csv
+A2|phi_for_power_ge70|24h|max,0.9,f70_A2_phi_threshold.csv
+A2|boot|t0|phi0.0|lo_min,8,f70_A2_power_bootstrap.csv
+A2|boot|t0|phi0.0|hi_max,40,f70_A2_power_bootstrap.csv
+A2|boot|t0|phi0.5|lo_min,34,f70_A2_power_bootstrap.csv
+A2|boot|t0|phi0.5|hi_max,68,f70_A2_power_bootstrap.csv
+A2|boot|24h|phi0.0|lo_min,3,f70_A2_power_bootstrap.csv
+A2|boot|24h|phi0.0|hi_max,7,f70_A2_power_bootstrap.csv
+A2|boot|24h|phi0.5|lo_min,26,f70_A2_power_bootstrap.csv
+A2|boot|24h|phi0.5|hi_max,41,f70_A2_power_bootstrap.csv
+A3|ward|s_t0|min,51.3,f70_A3_complete_case.csv
+A3|ward|s_t0|max,73.5,f70_A3_complete_case.csv
+A3|ICU|s_t0|min,51.5,f70_A3_complete_case.csv
+A3|ICU|s_t0|max,68.5,f70_A3_complete_case.csv
+A3|ICU|s_24h|min,87.0,f70_A3_complete_case.csv
+A3|ICU|s_24h|max,97.5,f70_A3_complete_case.csv
+A3|MIMIC-IV ICU|N complete APACHE II,303,f70_A3_complete_case.csv
+A3|eICU|N complete APACHE II,140,f70_A3_complete_case.csv
+A4|BISAP5|n_flag,132,f70_A4_local_approximations.csv
+A4|BISAP5|s_t0,54.7,f70_A4_local_approximations.csv
+A4|BISAP4|n_flag,41,f70_A4_local_approximations.csv
+A4|BISAP4|s_t0,78.6,f70_A4_local_approximations.csv
+A4|PA_CRP|n_flag,495,f70_A4_local_approximations.csv
+A4|PA_CRP|s_t0,56.5,f70_A4_local_approximations.csv
+A4|PA_noCRP|n_flag,418,f70_A4_local_approximations.csv
+A4|PA_noCRP|s_t0,58.0,f70_A4_local_approximations.csv
+A5|MIMIC-IV ICU|unobservable,81/455,f70_A5_icu_observation.csv
+A5|MIMIC-IV ICU|death_only,30/294,f70_A5_icu_observation.csv
+A5|MIMIC-IV ICU|early_death,25/294,f70_A5_icu_observation.csv
+A5|eICU|unobservable,110/458,f70_A5_icu_observation.csv
+A5|eICU|death_only,26/230,f70_A5_icu_observation.csv
+A5|eICU|early_death,20/230,f70_A5_icu_observation.csv
+A5|sens|s_t0|min,49.3,f70_A5_icu_observation.csv
+A5|sens|s_t0|max,68.8,f70_A5_icu_observation.csv
+A5|sens|s_24h|min,86.1,f70_A5_icu_observation.csv
+A5|sens|s_24h|max,93.6,f70_A5_icu_observation.csv
+A7|ICU|s_t0|min,47.4,f70_A7_harmonised_endpoint.csv
+A7|ICU|s_t0|max,65.0,f70_A7_harmonised_endpoint.csv
+A7|ICU|s_24h|min,83.7,f70_A7_harmonised_endpoint.csv
+A7|ICU|s_24h|max,94.0,f70_A7_harmonised_endpoint.csv
+A7|MIMIC hospital|s_t0,20.7,f70_A7_harmonised_endpoint.csv
+A7|MIMIC hospital|s_24h,69.2,f70_A7_harmonised_endpoint.csv
+A6|screen_ratio|t0|min,2.1,f70_A6_screening.csv
+A6|screen_ratio|t0|max,4.4,f70_A6_screening.csv
+A6|screen_ratio|24h|min,9.2,f70_A6_screening.csv
+A6|screen_ratio|24h|max,21.6,f70_A6_screening.csv
+A6|eICU APACHE|screened,1364/3622/14409,f70_A6_screening.csv
+A9|max abs diff bootstrap vs DeLong limits,0.007,f70_A9_vs_delong.csv
+A4b|SIRS2|n_flag,492,f70_A4b_local_carpo.csv
+A4b|SIRS2|s_t0,48.0,f70_A4b_local_carpo.csv
+A4b|CARPOapprox|n_flag,353,f70_A4b_local_carpo.csv
+A4b|CARPOapprox|s_t0,45.7,f70_A4b_local_carpo.csv
+"A3|complete minus all, s_t0, min (points)",-2.4,f70_A3_complete_case.csv
+ICU five trial rules (no BISAP)|t0|min,49.3,fig_rule_main.csv
+ICU five trial rules (no BISAP)|t0|max,61.8,fig_rule_main.csv
+ICU five trial rules (no BISAP)|24h|min,86.4,fig_rule_main.csv
+ICU five trial rules (no BISAP)|24h|max,91.3,fig_rule_main.csv
+A5|MIMIC-IV ICU|event rate|main,35.7,f70_A5_icu_observation.csv
+A5|MIMIC-IV ICU|event rate|exclude unobservable non-events,39.6,f70_A5_icu_observation.csv
+A5|eICU|event rate|main,24.4,f70_A5_icu_observation.csv
+A5|eICU|event rate|exclude unobservable non-events,27.7,f70_A5_icu_observation.csv

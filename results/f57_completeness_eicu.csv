@@ -1,0 +1,21 @@
+﻿db,variable,n_measured,N,pct
+eicu,Temperature,849,941,0.9022
+eicu,Heart rate,893,941,0.949
+eicu,Respiratory rate,892,941,0.9479
+eicu,Blood pressure,893,941,0.949
+eicu,White cell count,900,941,0.9564
+eicu,Haematocrit,750,941,0.797
+eicu,Sodium,800,941,0.8502
+eicu,Potassium,914,941,0.9713
+eicu,Creatinine,922,941,0.9798
+eicu,Urea/BUN,921,941,0.9787
+eicu,Glucose,918,941,0.9756
+eicu,Calcium,888,941,0.9437
+eicu,Albumin,823,941,0.8746
+eicu,CRP,36,941,0.0383
+eicu,pH,168,941,0.1785
+eicu,PaO2,369,941,0.3921
+eicu,PaCO2,168,941,0.1785
+eicu,FiO2,168,941,0.1785
+eicu,GCS,889,941,0.9447
+eicu,GCS assessable (not sedated),889,941,0.9447

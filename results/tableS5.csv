@@ -1,0 +1,19 @@
+﻿Variable,Local ward (n = 1343),MIMIC-IV hospital (n = 4440),MIMIC-IV ICU (n = 824),eICU (n = 941)
+Temperature,99.0,—,98.8,90.2
+Heart rate,99.2,—,99.8,94.9
+Respiratory rate,99.1,—,99.8,94.8
+Blood pressure,99.1,—,99.4,94.9
+White cell count,93.9,87.8,97.6,95.6
+Haematocrit,90.6,—,97.8,79.7
+Sodium,92.8,—,97.8,85.0
+Potassium,93.1,—,97.9,97.1
+Creatinine,86.6,—,97.8,98.0
+Urea/BUN,85.0,88.4,97.6,97.9
+Glucose,66.3,88.2,98.8,97.6
+Calcium,90.7,78.4,97.7,94.4
+Albumin,86.6,36.8,58.6,87.5
+CRP,38.5,1.3,1.7,3.8
+pH,54.4,—,38.4,17.8
+PaO2,54.4,7.0,40.2,39.2
+PaCO2,54.4,—,38.0,17.8
+FiO2,—,—,37.9,17.8

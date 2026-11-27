@@ -1,0 +1,36 @@
+﻿cohort,rule,bound,phi_for_power_ge50,phi_for_power_ge70
+Local ward,APACHE II ≥8,t0,0.6,0.9
+Local ward,All-comers,t0,0.4,0.8
+Local ward,BISAP ≥3,t0,0.5,0.8
+Local ward,COX-2 trial rule,t0,0.6,0.9
+Local ward,Glasgow ≥3,t0,0.6,0.9
+Local ward,PYTHON/APEC rule,t0,0.5,0.9
+Local ward,SIRS ≥2,t0,0.4,0.8
+MIMIC-IV ICU,APACHE II ≥8,24h,0.7,0.9
+MIMIC-IV ICU,APACHE II ≥8,t0,0.5,0.8
+MIMIC-IV ICU,All-comers,24h,0.7,0.9
+MIMIC-IV ICU,All-comers,t0,0.5,0.8
+MIMIC-IV ICU,BISAP ≥3,24h,0.7,0.9
+MIMIC-IV ICU,BISAP ≥3,t0,0.5,0.8
+MIMIC-IV ICU,COX-2 trial rule,24h,0.7,0.9
+MIMIC-IV ICU,COX-2 trial rule,t0,0.5,0.8
+MIMIC-IV ICU,Glasgow ≥3,24h,0.7,0.9
+MIMIC-IV ICU,Glasgow ≥3,t0,0.5,0.8
+MIMIC-IV ICU,PYTHON/APEC rule,24h,0.7,0.9
+MIMIC-IV ICU,PYTHON/APEC rule,t0,0.5,0.8
+MIMIC-IV ICU,SIRS ≥2,24h,0.7,0.9
+MIMIC-IV ICU,SIRS ≥2,t0,0.5,0.8
+eICU,APACHE II ≥8,24h,0.7,0.9
+eICU,APACHE II ≥8,t0,0.5,0.9
+eICU,All-comers,24h,0.7,0.9
+eICU,All-comers,t0,0.5,0.9
+eICU,BISAP ≥3,24h,0.7,0.9
+eICU,BISAP ≥3,t0,0.6,0.9
+eICU,COX-2 trial rule,24h,0.7,0.9
+eICU,COX-2 trial rule,t0,0.5,0.9
+eICU,Glasgow ≥3,24h,0.7,0.9
+eICU,Glasgow ≥3,t0,0.6,0.9
+eICU,PYTHON/APEC rule,24h,0.7,0.9
+eICU,PYTHON/APEC rule,t0,0.5,0.9
+eICU,SIRS ≥2,24h,0.7,0.9
+eICU,SIRS ≥2,t0,0.5,0.9

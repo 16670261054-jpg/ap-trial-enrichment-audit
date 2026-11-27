@@ -1,0 +1,79 @@
+{
+ "audit": {
+  "hct_fraction_x100": 902,
+  "hct_set_missing": 53,
+  "alb_gdl_x10": 19,
+  "alb_set_missing": 23,
+  "na_set_missing": 1,
+  "ph_set_missing": 1,
+  "temp_set_missing": 3,
+  "N": 1343,
+  "dup_key_rows": 2,
+  "BISAP_available": 1341,
+  "SAP": 200,
+  "death": 25,
+  "SAP_grade_old": 271,
+  "persOF_and_SAPgrade": 187,
+  "persOF_2d": 218,
+  "BISAP_sheet_ge3": 15,
+  "BISAP_recalc_ge3": 132,
+  "OF0_E1": 190,
+  "OF0_and_SAP": 94,
+  "CRP_measured": 517,
+  "PaO2_measured": 731,
+  "SIRS_components_complete": 1249,
+  "SAP_missed_by_all_core_rules": 27
+ },
+ "score_distribution": {
+  "APACHE2": {
+   "count": 1343.0,
+   "mean": 5.32,
+   "std": 3.85,
+   "min": 0.0,
+   "25%": 2.0,
+   "50%": 5.0,
+   "75%": 8.0,
+   "max": 22.0
+  },
+  "SIRS": {
+   "count": 1343.0,
+   "mean": 1.19,
+   "std": 1.06,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 4.0
+  },
+  "Glasgow7": {
+   "count": 1343.0,
+   "mean": 1.3,
+   "std": 1.2,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 6.0
+  },
+  "BISAP": {
+   "count": 1343.0,
+   "mean": 1.11,
+   "std": 1.02,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 5.0
+  },
+  "BISAP_sheet": {
+   "count": 1341.0,
+   "mean": 0.68,
+   "std": 0.74,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 1.0,
+   "75%": 1.0,
+   "max": 4.0
+  }
+ }
+}

@@ -1,0 +1,14 @@
+﻿SIRS>=2 (Auxora),"BISAP>=3 (4-item, lower bound)",APACHE II>=8,Glasgow>=3 (7-item),n,events
+True,False,True,False,259,62
+True,True,True,True,211,134
+True,True,True,False,117,45
+True,False,True,True,103,33
+True,False,False,False,50,2
+False,False,True,False,44,7
+False,False,False,False,13,1
+False,False,True,True,10,5
+True,False,False,True,7,0
+False,True,True,False,6,3
+False,True,True,True,2,2
+False,False,False,True,1,0
+True,True,False,False,1,0

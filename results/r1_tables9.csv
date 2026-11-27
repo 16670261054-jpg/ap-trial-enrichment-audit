@@ -1,0 +1,28 @@
+﻿Cohort,Rule,N (all) or n flagged (approximation rows),N (complete case),"All, by t0 %","Complete case, by t0 %","All, by 24 h %","Complete case, by 24 h %"
+Local ward,SIRS ≥2,1343,1249,48.0,51.3,,
+Local ward,BISAP ≥3,1343,1125,54.7,62.5,,
+Local ward,APACHE II ≥8,1343,654,59.4,64.0,,
+Local ward,Glasgow ≥3,1343,593,71.3,73.5,,
+Local ward,PYTHON/APEC rule,1343,564,56.5,63.5,,
+Local ward,COX-2 trial rule,1343,654,60.6,65.4,,
+Local ward,All-comers,1343,1343,47.0,47.0,,
+MIMIC-IV ICU,SIRS ≥2,824,796,51.1,51.5,87.3,87.4
+MIMIC-IV ICU,BISAP ≥3,824,789,54.9,55.3,90.2,90.5
+MIMIC-IV ICU,APACHE II ≥8,824,303,49.5,58.1,88.0,96.8
+MIMIC-IV ICU,Glasgow ≥3,824,199,51.1,63.7,88.5,97.1
+MIMIC-IV ICU,PYTHON/APEC rule,824,198,49.5,65.2,88.0,97.0
+MIMIC-IV ICU,COX-2 trial rule,824,303,49.3,58.1,87.7,96.8
+MIMIC-IV ICU,All-comers,824,824,49.0,49.0,87.1,87.1
+eICU,SIRS ≥2,941,812,56.6,55.7,86.4,87.0
+eICU,BISAP ≥3,941,802,65.3,62.9,92.7,92.2
+eICU,APACHE II ≥8,941,140,57.5,67.1,88.1,97.5
+eICU,Glasgow ≥3,941,321,61.8,67.2,91.3,95.0
+eICU,PYTHON/APEC rule,941,125,57.7,68.5,88.1,97.3
+eICU,COX-2 trial rule,941,140,57.9,67.5,88.2,97.5
+eICU,All-comers,941,941,57.4,57.4,87.4,87.4
+Local ward (approximation),BISAP ≥3 (5 items),132,,54.7,,,
+Local ward (approximation),"BISAP ≥3 (4 items, no pleural effusion)",41,,78.6,,,
+Local ward (approximation),PYTHON/APEC rule (with CRP),495,,56.5,,,
+Local ward (approximation),PYTHON/APEC rule (without CRP),418,,58.0,,,
+Local ward (approximation),SIRS ≥2 (as simulated),492,,48.0,,,
+Local ward (approximation),CARPO approximation (SIRS ≥2 plus haematocrit or pleural effusion),353,,45.7,,,

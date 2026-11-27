@@ -1,0 +1,8 @@
+﻿Protocol element,Target prevention trial,Emulation in this audit
+Eligibility,Adults with AP meeting a published enrollment rule (Table S2),Rule reconstructed from admission or first-24-h values; non-score exclusions not applied
+Treatment strategies,"Preventive intervention vs control, started at enrollment","Not emulated; effects enter only through the dilution model (RRR 25%, φ)"
+Assignment,Randomization at enrollment,Not applicable (no treatment comparison)
+Time zero,Earliest time at which the rule can enroll,t0 = hospital or ICU admission (lower bound) and end of the 24-h scoring window (upper bound); 6 h and 12 h in ICU cohorts
+Outcome,Persistent organ failure (>48 h),Cohort-specific definitions (Table S3); new-onset organ failure in patients free of organ failure by 24 h
+Follow-up,From enrollment to discharge or day 14,ICU days 0 to 13 (ICU cohorts); hospital stay (local ward); 14 days (MIMIC-IV hospital)
+Quantities audited,"Event rate, power, sample size","Share of captured events with organ failure at enrollment; event rate; AUC for new-onset organ failure; power, sample size and number screened"

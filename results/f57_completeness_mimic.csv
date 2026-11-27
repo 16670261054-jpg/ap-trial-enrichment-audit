@@ -1,0 +1,28 @@
+﻿db,variable,n_measured,N,pct
+mimic_hospital,White cell count,3897,4440,0.8777
+mimic_hospital,Glucose,3916,4440,0.882
+mimic_hospital,Urea/BUN,3924,4440,0.8838
+mimic_hospital,Calcium,3482,4440,0.7842
+mimic_hospital,Albumin,1634,4440,0.368
+mimic_hospital,CRP,58,4440,0.0131
+mimic_hospital,PaO2,309,4440,0.0696
+mimic_icu,Temperature,814,824,0.9879
+mimic_icu,Heart rate,822,824,0.9976
+mimic_icu,Respiratory rate,822,824,0.9976
+mimic_icu,Blood pressure,819,824,0.9939
+mimic_icu,White cell count,804,824,0.9757
+mimic_icu,Haematocrit,806,824,0.9782
+mimic_icu,Sodium,806,824,0.9782
+mimic_icu,Potassium,807,824,0.9794
+mimic_icu,Creatinine,806,824,0.9782
+mimic_icu,Urea/BUN,804,824,0.9757
+mimic_icu,Glucose,814,824,0.9879
+mimic_icu,Calcium,805,824,0.9769
+mimic_icu,Albumin,483,824,0.5862
+mimic_icu,CRP,14,824,0.017
+mimic_icu,pH,316,824,0.3835
+mimic_icu,PaO2,331,824,0.4017
+mimic_icu,PaCO2,313,824,0.3799
+mimic_icu,FiO2,312,824,0.3786
+mimic_icu,GCS,817,824,0.9915
+mimic_icu,GCS assessable (not sedated),722,824,0.8762

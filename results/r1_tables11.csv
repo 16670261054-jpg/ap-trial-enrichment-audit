@@ -1,0 +1,22 @@
+﻿Cohort,Rule,Unrestricted: n per arm,Unrestricted: screened,Exclusion at t0: n per arm,Exclusion at t0: screened,Ratio screened (t0),Exclusion at 24 h: n per arm,Exclusion at 24 h: screened,Ratio screened (24 h)
+Local ward,SIRS ≥2,686,"3,746","1,167","7,916",2.1,,,
+Local ward,BISAP ≥3,194,"3,948",298,"10,532",2.7,,,
+Local ward,APACHE II ≥8,372,"2,922",645,"8,411",2.9,,,
+Local ward,Glasgow ≥3,342,"4,012",841,"17,787",4.4,,,
+Local ward,PYTHON/APEC rule,513,"2,784",929,"7,297",2.6,,,
+Local ward,COX-2 trial rule,500,"2,747",884,"7,942",2.9,,,
+Local ward,All-comers,"1,283","2,566","2,198","5,121",2.0,,,
+MIMIC-IV ICU,SIRS ≥2,403,888,689,"2,095",2.4,"2,206","9,517",10.7
+MIMIC-IV ICU,BISAP ≥3,210,"1,027",350,"2,814",2.7,"1,077","17,067",16.6
+MIMIC-IV ICU,APACHE II ≥8,375,822,611,"1,872",2.3,"2,055","9,460",11.5
+MIMIC-IV ICU,Glasgow ≥3,229,"1,130",347,"2,737",2.4,"1,126","15,464",13.7
+MIMIC-IV ICU,PYTHON/APEC rule,381,827,623,"1,881",2.3,"2,105","9,479",11.5
+MIMIC-IV ICU,COX-2 trial rule,398,836,653,"1,888",2.3,"2,182","9,245",11.1
+MIMIC-IV ICU,All-comers,423,846,699,"1,892",2.2,"2,282","8,787",10.4
+eICU,SIRS ≥2,574,"1,564","1,018","4,042",2.6,"2,754","14,318",9.2
+eICU,BISAP ≥3,232,"1,820",395,"6,465",3.6,"1,126","39,244",21.6
+eICU,APACHE II ≥8,563,"1,364","1,016","3,622",2.7,"3,047","14,409",10.6
+eICU,Glasgow ≥3,384,"1,592",693,"4,904",3.1,"2,371","25,499",16.0
+eICU,PYTHON/APEC rule,585,"1,370","1,068","3,648",2.7,"3,226","14,456",10.6
+eICU,COX-2 trial rule,606,"1,376","1,112","3,672",2.7,"3,331","14,478",10.5
+eICU,All-comers,706,"1,412","1,336","3,687",2.6,"3,937","13,596",9.6
